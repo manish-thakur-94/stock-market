@@ -8,7 +8,7 @@
  * 4. Add a Time-driven Trigger (Triggers -> Add Trigger -> sendDailySummary -> Day timer -> 4pm-5pm IST)
  */
 
-const RECIPIENT_EMAIL = "mansihthakur3194@gmail.com";
+const RECIPIENT_EMAIL = "YOUR_EMAIL@gmail.com";
 const DATA_JSON_URL = "https://<YOUR_GITHUB_USERNAME>.github.io/<YOUR_REPO_NAME>/data.json";
 
 function sendDailySummary() {
