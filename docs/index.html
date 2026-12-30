@@ -89,6 +89,32 @@
   </header>
 
   <main>
+    <!-- Live Indian & Global Indices (TradingView) -->
+    <section class="card" style="padding:0.75rem 1rem;">
+      <h2 style="margin-bottom:0.5rem;">Indian &amp; Global Indices <span class="kpi-label">Live / Last Close</span></h2>
+      <div class="tradingview-widget-container">
+        <div class="tradingview-widget-container__widget"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-tickers.js" async>
+        {
+          "symbols": [
+            { "proName": "NSE:NIFTY", "title": "NIFTY 50" },
+            { "proName": "BSE:SENSEX", "title": "SENSEX" },
+            { "proName": "NSE:BANKNIFTY", "title": "BANK NIFTY" },
+            { "proName": "FOREXCOM:SPXUSD", "title": "S&P 500" },
+            { "proName": "FOREXCOM:NSXUSD", "title": "NASDAQ" },
+            { "proName": "FOREXCOM:DJI", "title": "DOW JONES" },
+            { "proName": "FOREXCOM:UKXGBP", "title": "FTSE 100" },
+            { "proName": "INDEX:NKY", "title": "NIKKEI 225" }
+          ],
+          "isTransparent": true,
+          "showSymbolLogo": true,
+          "colorTheme": "dark",
+          "locale": "en"
+        }
+        </script>
+      </div>
+    </section>
+
     <!-- KPI Row -->
     <section class="kpis">
       <div class="card">
@@ -271,16 +297,20 @@
 
     function updateClock() {
       const now = new Date();
-      const istStr = now.toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hour12: false });
-      document.getElementById("istClock").textContent = istStr + " IST";
+      const localDateTime = now.toLocaleString(undefined, {
+        weekday: "short", day: "2-digit", month: "short", year: "numeric",
+        hour: "2-digit", minute: "2-digit", second: "2-digit"
+      });
+      const istTime = now.toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hour12: false });
+      document.getElementById("istClock").textContent = `${localDateTime} (IST ${istTime})`;
       const day = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Kolkata" })).getDay();
-      const isOpen = day >= 1 && day <= 5 && istStr >= "09:15" && istStr <= "15:30";
+      const isOpen = day >= 1 && day <= 5 && istTime >= "09:15" && istTime <= "15:30";
       const pill = document.getElementById("marketPill");
-      pill.textContent = isOpen ? "MARKET OPEN" : "MARKET CLOSED";
+      pill.textContent = isOpen ? "NSE LIVE" : "NSE CLOSED (LAST CLOSE)";
       pill.className = "pill " + (isOpen ? "open" : "closed");
     }
     updateClock();
-    setInterval(updateClock, 30000);
+    setInterval(updateClock, 1000);
 
     fetch("./data.json")
       .then(r => r.json())
