@@ -142,6 +142,24 @@
       </table>
     </section>
 
+    <!-- Live Stock Search & TradingView Charts -->
+    <section class="card">
+      <h2>Live Stock Search &amp; Interactive Charts <span class="kpi-label">Powered by TradingView</span></h2>
+      <div style="display:flex;gap:0.6rem;align-items:center;flex-wrap:wrap;margin-bottom:1rem;">
+        <input id="tvSymbolInput" type="text" value="RELIANCE" placeholder="Enter NSE symbol (e.g. TCS, INFY, SBIN)"
+          style="background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:0.45rem 0.7rem;font-size:0.9rem;min-width:240px;" />
+        <button id="tvLoadBtn"
+          style="background:var(--accent);color:#0b1120;border:none;border-radius:6px;padding:0.48rem 0.95rem;font-weight:700;cursor:pointer;">
+          Load Live Chart
+        </button>
+        <span style="color:var(--muted);font-size:0.82rem;">Try: RELIANCE, TCS, HDFCBANK, INFY, ICICIBANK, SBIN</span>
+      </div>
+      <div class="grid2" style="grid-template-columns: 2fr 1fr;">
+        <div id="tvChartContainer" style="min-height:420px;background:var(--bg);border-radius:8px;overflow:hidden;"></div>
+        <div id="tvGaugeContainer" style="min-height:420px;background:var(--bg);border-radius:8px;overflow:hidden;"></div>
+      </div>
+    </section>
+
     <!-- Multi-Horizon Predictor -->
     <section class="card">
       <h2>Multi-Horizon Stock Predictor (Today → 5 Years)</h2>
@@ -184,6 +202,73 @@
   <footer>Educational paper-trading &amp; market analysis project only. Not financial advice. No live orders placed.</footer>
 
   <script>
+    function loadTradingView(rawSymbol) {
+      const sym = (rawSymbol || "RELIANCE").trim().toUpperCase().replace(/\.NS$|\.BO$/i, "");
+      const tvSym = sym.includes(":") ? sym : "NSE:" + sym;
+
+      const chartBox = document.getElementById("tvChartContainer");
+      chartBox.innerHTML = "";
+      const chartScript = document.createElement("script");
+      chartScript.src = "https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js";
+      chartScript.async = true;
+      chartScript.textContent = JSON.stringify({
+        autosize: true,
+        symbol: tvSym,
+        interval: "15",
+        timezone: "Asia/Kolkata",
+        theme: "dark",
+        style: "1",
+        locale: "en",
+        allow_symbol_change: true,
+        support_host: "https://www.tradingview.com"
+      });
+      const chartWrap = document.createElement("div");
+      chartWrap.className = "tradingview-widget-container";
+      chartWrap.style.height = "420px";
+      chartWrap.style.width = "100%";
+      const chartInner = document.createElement("div");
+      chartInner.className = "tradingview-widget-container__widget";
+      chartInner.style.height = "100%";
+      chartInner.style.width = "100%";
+      chartWrap.appendChild(chartInner);
+      chartWrap.appendChild(chartScript);
+      chartBox.appendChild(chartWrap);
+
+      const gaugeBox = document.getElementById("tvGaugeContainer");
+      gaugeBox.innerHTML = "";
+      const gaugeScript = document.createElement("script");
+      gaugeScript.src = "https://s3.tradingview.com/external-embedding/embed-widget-technical-analysis.js";
+      gaugeScript.async = true;
+      gaugeScript.textContent = JSON.stringify({
+        interval: "1D",
+        width: "100%",
+        isTransparent: true,
+        height: 420,
+        symbol: tvSym,
+        showIntervalTabs: true,
+        displayMode: "single",
+        locale: "en",
+        colorTheme: "dark"
+      });
+      const gaugeWrap = document.createElement("div");
+      gaugeWrap.className = "tradingview-widget-container";
+      gaugeWrap.style.height = "420px";
+      gaugeWrap.style.width = "100%";
+      const gaugeInner = document.createElement("div");
+      gaugeInner.className = "tradingview-widget-container__widget";
+      gaugeWrap.appendChild(gaugeInner);
+      gaugeWrap.appendChild(gaugeScript);
+      gaugeBox.appendChild(gaugeWrap);
+    }
+
+    document.getElementById("tvLoadBtn").addEventListener("click", () => {
+      loadTradingView(document.getElementById("tvSymbolInput").value);
+    });
+    document.getElementById("tvSymbolInput").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") loadTradingView(e.target.value);
+    });
+    loadTradingView("RELIANCE");
+
     function updateClock() {
       const now = new Date();
       const istStr = now.toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hour12: false });
