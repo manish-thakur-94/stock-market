@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nifty 100 Live Market Pulse & Paper Trader</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-2: #1a2642;
+      --border: #263554;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --red: #ef4444;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
+
+    /* Ticker Tape */
+    .ticker-wrap { background: #070b14; border-bottom: 1px solid var(--border); overflow: hidden; white-space: nowrap; }
+    .ticker { display: inline-block; padding: 0.45rem 0; animation: scroll 38s linear infinite; font-size: 0.85rem; }
+    .ticker span { margin: 0 1.25rem; }
+    @keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+    /* Header / Hero */
+    header { padding: 1.5rem 2rem; background: linear-gradient(135deg, #131c31 0%, #0f172a 100%); border-bottom: 1px solid var(--border); }
+    .header-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+    .brand h1 { margin: 0 0 0.25rem 0; font-size: 1.65rem; letter-spacing: -0.02em; }
+    .brand p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .status-box { display: flex; gap: 0.6rem; align-items: center; flex-wrap: wrap; }
+    .pill { padding: 0.35rem 0.75rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; background: var(--surface-2); border: 1px solid var(--border); }
+    .pill.open { color: var(--green); border-color: rgba(34,197,94,0.4); }
+    .pill.closed { color: #f59e0b; border-color: rgba(245,158,11,0.4); }
+
+    /* Layout */
+    main { max-width: 1200px; margin: 1.5rem auto; padding: 0 1rem; display: grid; gap: 1.25rem; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.15rem 1.25rem; }
+    .card h2 { margin: 0 0 0.85rem 0; font-size: 1.05rem; color: #f8fafc; display: flex; justify-content: space-between; align-items: center; }
+    .kpi-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-val { font-size: 1.65rem; font-weight: 700; margin-top: 0.35rem; }
+    .green { color: var(--green); }
+    .red { color: var(--red); }
+    .accent { color: var(--accent); }
+
+    /* Breadth bar */
+    .breadth-bar { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; display: flex; margin-top: 0.65rem; }
+    .breadth-adv { background: var(--green); height: 100%; }
+    .breadth-dec { background: var(--red); height: 100%; }
+
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1rem; }
+    .grid-sectors { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem; }
+    .sector-tile { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem; }
+    .sector-tile .name { font-weight: 600; font-size: 0.9rem; }
+    .sector-tile .sub { color: var(--muted); font-size: 0.78rem; margin-top: 0.2rem; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; }
+    tr:last-child td { border-bottom: none; }
+    select { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 0.4rem 0.65rem; font-size: 0.9rem; }
+    .badge { padding: 0.2rem 0.5rem; border-radius: 6px; font-size: 0.75rem; font-weight: 700; }
+    .badge.buy { background: rgba(34,197,94,0.15); color: var(--green); }
+    .badge.sell { background: rgba(239,68,68,0.15); color: var(--red); }
+    footer { text-align: center; padding: 1.75rem 1rem; color: #64748b; font-size: 0.8rem; border-top: 1px solid var(--border); margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="ticker-wrap">
+    <div class="ticker" id="tickerTape">
+      <span>Loading Nifty 100 live tape…</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>Nifty 100 Live Market Pulse</h1>
+        <p id="updated">Educational Equity-Cash Paper Trading &amp; Multi-Horizon Analysis</p>
+      </div>
+      <div class="status-box">
+        <span class="pill" id="istClock">--:-- IST</span>
+        <span class="pill closed" id="marketPill">MARKET CLOSED</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- KPI Row -->
+    <section class="kpis">
+      <div class="card">
+        <div class="kpi-label">Daily Starting Capital</div>
+        <div class="kpi-val accent" id="capital">₹50,000</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Max Daily Trades</div>
+        <div class="kpi-val" id="maxTrades">8</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Scanned Universe</div>
+        <div class="kpi-val" id="scanned">-</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Market Breadth</div>
+        <div class="kpi-val" style="font-size:1.25rem;">
+          <span class="green" id="advancers">-</span> Adv / <span class="red" id="decliners">-</span> Dec
+        </div>
+        <div class="breadth-bar">
+          <div class="breadth-adv" id="advBar" style="width:50%"></div>
+          <div class="breadth-dec" id="decBar" style="width:50%"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gainers & Losers -->
+    <section class="grid2">
+      <div class="card">
+        <h2>Top Gainers (Today)</h2>
+        <table>
+          <thead><tr><th>Symbol</th><th>Price</th><th>Change</th></tr></thead>
+          <tbody id="gainers"></tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h2>Top Losers (Today)</h2>
+        <table>
+          <thead><tr><th>Symbol</th><th>Price</th><th>Change</th></tr></thead>
+          <tbody id="losers"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Active Paper Trade Alerts -->
+    <section class="card">
+      <h2>Active Paper Trade Alerts <span class="kpi-label">Equity Cash Only · No F&amp;O</span></h2>
+      <table>
+        <thead><tr><th>Side</th><th>Symbol</th><th>Conf</th><th>Entry</th><th>Stop Loss</th><th>Target</th><th>Sentiment</th><th>Signal Context</th></tr></thead>
+        <tbody id="signals"></tbody>
+      </table>
+    </section>
+
+    <!-- Multi-Horizon Predictor -->
+    <section class="card">
+      <h2>Multi-Horizon Stock Predictor (Today → 5 Years)</h2>
+      <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;margin-bottom:0.75rem;">
+        <label for="predSelect" style="color:var(--muted);font-size:0.9rem;">Select Stock:</label>
+        <select id="predSelect"></select>
+        <span id="predVerdict" style="font-weight:700;"></span>
+      </div>
+      <p id="predMeta" style="margin:0 0 0.75rem 0;color:var(--muted);font-size:0.85rem;"></p>
+      <table>
+        <thead><tr><th>Horizon</th><th>Suggested Buy</th><th>Predicted Sell (Base)</th><th>Bull Case</th><th>Bear Case</th><th>Est. Return</th></tr></thead>
+        <tbody id="predRows"></tbody>
+      </table>
+    </section>
+
+    <!-- Domain / Sector Context -->
+    <section class="card">
+      <h2>Nifty 100 Domain &amp; Sector Coverage</h2>
+      <div class="grid-sectors">
+        <div class="sector-tile"><div class="name">Banking &amp; Financials</div><div class="sub">HDFCBANK, ICICIBANK, SBIN, KOTAKBANK</div></div>
+        <div class="sector-tile"><div class="name">IT &amp; Software</div><div class="sub">TCS, INFY, WIPRO, HCLTECH, TECHM</div></div>
+        <div class="sector-tile"><div class="name">Energy &amp; Oil/Gas</div><div class="sub">RELIANCE, ONGC, NTPC, BPCL, GAIL</div></div>
+        <div class="sector-tile"><div class="name">Auto &amp; Mobility</div><div class="sub">MARUTI, M&amp;M, EICHERMOT, HEROMOTOCO</div></div>
+        <div class="sector-tile"><div class="name">Pharma &amp; Health</div><div class="sub">SUNPHARMA, CIPLA, DRREDDY, APOLLOHOSP</div></div>
+        <div class="sector-tile"><div class="name">FMCG &amp; Consumer</div><div class="sub">ITC, HINDUNILVR, NESTLEIND, TITAN</div></div>
+      </div>
+    </section>
+
+    <!-- Market Calendar -->
+    <section class="card">
+      <h2>NSE Market Schedule &amp; Automation Calendar (IST)</h2>
+      <p style="margin:0;color:var(--muted);font-size:0.9rem;">
+        Trading Days: <b>Monday – Friday</b> &nbsp;|&nbsp;
+        NSE Hours: <b>09:15 – 15:30 IST</b> &nbsp;|&nbsp;
+        Automated GitHub Scans: <b>09:20 IST (Open)</b>, <b>12:30 IST (Mid-Day)</b>, <b>15:40 IST (EOD Review)</b>
+      </p>
+    </section>
+  </main>
+
+  <footer>Educational paper-trading &amp; market analysis project only. Not financial advice. No live orders placed.</footer>
+
+  <script>
+    function updateClock() {
+      const now = new Date();
+      const istStr = now.toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hour12: false });
+      document.getElementById("istClock").textContent = istStr + " IST";
+      const day = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Kolkata" })).getDay();
+      const isOpen = day >= 1 && day <= 5 && istStr >= "09:15" && istStr <= "15:30";
+      const pill = document.getElementById("marketPill");
+      pill.textContent = isOpen ? "MARKET OPEN" : "MARKET CLOSED";
+      pill.className = "pill " + (isOpen ? "open" : "closed");
+    }
+    updateClock();
+    setInterval(updateClock, 30000);
+
+    fetch("./data.json")
+      .then(r => r.json())
+      .then(d => {
+        document.getElementById("updated").textContent = "Last updated: " + d.updated_at + " · Nifty 50 / Next 50 / 100";
+        document.getElementById("capital").textContent = "₹" + Number(d.daily_capital).toLocaleString("en-IN");
+        document.getElementById("maxTrades").textContent = d.max_daily_trades || 8;
+        const adv = d.market_summary.advancers || 0;
+        const dec = d.market_summary.decliners || 0;
+        const tot = Math.max(1, adv + dec);
+        document.getElementById("scanned").textContent = d.market_summary.scanned;
+        document.getElementById("advancers").textContent = adv;
+        document.getElementById("decliners").textContent = dec;
+        document.getElementById("advBar").style.width = ((adv / tot) * 100).toFixed(1) + "%";
+        document.getElementById("decBar").style.width = ((dec / tot) * 100).toFixed(1) + "%";
+
+        // Build ticker tape from gainers + losers
+        const tapeItems = [...(d.top_gainers || []), ...(d.top_losers || [])];
+        if (tapeItems.length) {
+          const html = tapeItems.map(m =>
+            `<span><b>${m.symbol}</b> ₹${m.close} <b class="${m.change_pct >= 0 ? "green" : "red"}">${m.change_pct >= 0 ? "+" : ""}${m.change_pct}%</b></span>`
+          ).join("");
+          document.getElementById("tickerTape").innerHTML = html + html;
+        }
+
+        const fillMovers = (id, list, cls) => {
+          document.getElementById(id).innerHTML = list.map(m =>
+            `<tr><td><b>${m.symbol}</b></td><td>₹${m.close}</td><td class="${cls}">${m.change_pct > 0 ? "+" : ""}${m.change_pct}%</td></tr>`
+          ).join("") || "<tr><td colspan='3'>No data</td></tr>";
+        };
+        fillMovers("gainers", d.top_gainers || [], "green");
+        fillMovers("losers", d.top_losers || [], "red");
+
+        document.getElementById("signals").innerHTML = (d.signals || []).map(s =>
+          `<tr>
+            <td><span class="badge ${s.side === "BUY" ? "buy" : "sell"}">${s.side}</span></td>
+            <td><b>${s.symbol}</b></td>
+            <td>${s.confidence}%</td>
+            <td>₹${s.entry}</td>
+            <td>₹${s.stop_loss}</td>
+            <td>₹${s.target}</td>
+            <td>${s.sentiment_label || "NEUTRAL"}</td>
+            <td>${s.reason || ""}</td>
+          </tr>`
+        ).join("") || "<tr><td colspan='8'>No active alerts</td></tr>";
+
+        const preds = d.predictions || {};
+        const syms = Object.keys(preds);
+        const sel = document.getElementById("predSelect");
+        const renderPred = (sym) => {
+          const p = preds[sym];
+          if (!p) return;
+          const vCls = p.verdict.includes("BUY") ? "green" : (p.verdict.includes("SELL") ? "red" : "");
+          const vEl = document.getElementById("predVerdict");
+          vEl.textContent = `${p.verdict} (${p.verdict_score}/100)`;
+          vEl.className = vCls;
+          const r = p.ratios || {};
+          document.getElementById("predMeta").textContent =
+            `${r.name || sym} | Price: ₹${p.current_price} | RSI: ${p.rsi} | P/E: ${r.pe_ratio ? r.pe_ratio.toFixed(1) : "N/A"} | P/B: ${r.pb_ratio ? r.pb_ratio.toFixed(2) : "N/A"} | Sector: ${r.sector || "N/A"} | Sentiment: ${(p.sentiment && p.sentiment.label) || "NEUTRAL"}`;
+          document.getElementById("predRows").innerHTML = (p.forecasts || []).map(f =>
+            `<tr>
+              <td><b>${f.horizon}</b></td>
+              <td>₹${f.suggested_buy}</td>
+              <td><b>₹${f.predicted_sell_base}</b></td>
+              <td class="green">₹${f.bull_case}</td>
+              <td class="red">₹${f.bear_case}</td>
+              <td class="${f.est_return_pct >= 0 ? "green" : "red"}">${f.est_return_pct >= 0 ? "+" : ""}${f.est_return_pct}%</td>
+            </tr>`
+          ).join("");
+        };
+        if (syms.length) {
+          sel.innerHTML = syms.map(s => `<option value="${s}">${s}</option>`).join("");
+          sel.addEventListener("change", () => renderPred(sel.value));
+          renderPred(syms[0]);
+        } else {
+          document.getElementById("predMeta").textContent = "Run GitHub Actions to populate multi-horizon predictions.";
+        }
+      })
+      .catch(() => {
+        document.getElementById("updated").textContent = "Waiting for GitHub Actions to generate data.json…";
+      });
+  </script>
+</body>
+</html>
