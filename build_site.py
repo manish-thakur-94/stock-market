@@ -69,11 +69,20 @@ def build_snapshot(max_symbols: int = 25, use_news: bool = True) -> dict:
         if res.get("ok"):
             predictions[sym] = res
 
-    # Fetch last close value & recorded date for major Indian & Global indices
+    # Fetch last close value & recorded date for 10 Indian + 5 International indices
     index_map = [
+        # India (10)
         ("NIFTY 50", "^NSEI", "IST"),
         ("SENSEX", "^BSESN", "IST"),
         ("BANK NIFTY", "^NSEBANK", "IST"),
+        ("NIFTY IT", "^CNXIT", "IST"),
+        ("NIFTY PHARMA", "^CNXPHARMA", "IST"),
+        ("NIFTY AUTO", "^CNXAUTO", "IST"),
+        ("NIFTY FMCG", "^CNXFMCG", "IST"),
+        ("NIFTY METAL", "^CNXMETAL", "IST"),
+        ("NIFTY ENERGY", "^CNXENERGY", "IST"),
+        ("INDIA VIX", "^INDIAVIX", "IST"),
+        # International (5)
         ("S&P 500", "^GSPC", "US"),
         ("NASDAQ", "^IXIC", "US"),
         ("DOW JONES", "^DJI", "US"),
