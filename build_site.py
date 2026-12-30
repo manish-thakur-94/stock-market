@@ -69,6 +69,34 @@ def build_snapshot(max_symbols: int = 25, use_news: bool = True) -> dict:
         if res.get("ok"):
             predictions[sym] = res
 
+    # Fetch last close value & recorded date for major Indian & Global indices
+    index_map = [
+        ("NIFTY 50", "^NSEI", "IST"),
+        ("SENSEX", "^BSESN", "IST"),
+        ("BANK NIFTY", "^NSEBANK", "IST"),
+        ("S&P 500", "^GSPC", "US"),
+        ("NASDAQ", "^IXIC", "US"),
+        ("DOW JONES", "^DJI", "US"),
+        ("FTSE 100", "^FTSE", "UK"),
+        ("NIKKEI 225", "^N225", "JP"),
+    ]
+    indices_status = []
+    for label, yf_sym, region in index_map:
+        idf = fetch_ohlcv(yf_sym, period="5d", interval="1d")
+        if not idf.empty:
+            last_close = round(float(idf["Close"].iloc[-1]), 2)
+            last_date = idf.index[-1].strftime("%Y-%m-%d")
+            prev_close = float(idf["Close"].iloc[-2]) if len(idf) >= 2 else last_close
+            chg_pct = round(((last_close - prev_close) / prev_close) * 100.0, 2) if prev_close else 0.0
+            indices_status.append({
+                "name": label,
+                "symbol": yf_sym,
+                "region": region,
+                "last_close": last_close,
+                "change_pct": chg_pct,
+                "last_close_date": last_date,
+            })
+
     return {
         "updated_at": now_ist.strftime("%Y-%m-%d %H:%M IST"),
         "daily_capital": config.DAILY_CAPITAL,
@@ -79,6 +107,7 @@ def build_snapshot(max_symbols: int = 25, use_news: bool = True) -> dict:
             "decliners": decliners,
             "unchanged": len(movers) - advancers - decliners,
         },
+        "indices_status": indices_status,
         "top_gainers": top_gainers,
         "top_losers": top_losers,
         "signals": signals_sorted,

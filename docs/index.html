@@ -113,6 +113,7 @@
         }
         </script>
       </div>
+      <div id="indicesStatusGrid" class="grid-sectors" style="margin-top:0.65rem;"></div>
     </section>
 
     <!-- KPI Row -->
@@ -326,6 +327,39 @@
         document.getElementById("decliners").textContent = dec;
         document.getElementById("advBar").style.width = ((adv / tot) * 100).toFixed(1) + "%";
         document.getElementById("decBar").style.width = ((dec / tot) * 100).toFixed(1) + "%";
+
+        // Render Index LIVE / CLOSED badges with last close value & recorded date
+        const idxStatus = d.indices_status || [];
+        if (idxStatus.length) {
+          const isRegionOpen = (region) => {
+            const now = new Date();
+            const map = {
+              IST: { tz: "Asia/Kolkata", open: "09:15", close: "15:30" },
+              US:  { tz: "America/New_York", open: "09:30", close: "16:00" },
+              UK:  { tz: "Europe/London", open: "08:00", close: "16:30" },
+              JP:  { tz: "Asia/Tokyo", open: "09:00", close: "15:00" },
+            };
+            const cfg = map[region];
+            if (!cfg) return false;
+            const local = new Date(now.toLocaleString("en-US", { timeZone: cfg.tz }));
+            const day = local.getDay();
+            const hhmm = now.toLocaleTimeString("en-GB", { timeZone: cfg.tz, hour: "2-digit", minute: "2-digit", hour12: false });
+            return day >= 1 && day <= 5 && hhmm >= cfg.open && hhmm <= cfg.close;
+          };
+          document.getElementById("indicesStatusGrid").innerHTML = idxStatus.map(ix => {
+            const open = isRegionOpen(ix.region);
+            const icon = open ? "🟢 LIVE" : "🟠 CLOSED";
+            const cls = ix.change_pct >= 0 ? "green" : "red";
+            return `<div class="sector-tile">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.35rem;">
+                <span class="name">${ix.name}</span>
+                <span style="font-size:0.7rem;font-weight:700;color:${open ? "#22c55e" : "#f59e0b"};">${icon}</span>
+              </div>
+              <div style="font-weight:700;margin-top:0.25rem;">${Number(ix.last_close).toLocaleString("en-IN")} <span class="${cls}" style="font-size:0.8rem;">${ix.change_pct >= 0 ? "+" : ""}${ix.change_pct}%</span></div>
+              <div class="sub">Last close: ${ix.last_close_date}</div>
+            </div>`;
+          }).join("");
+        }
 
         // Build ticker tape from gainers + losers
         const tapeItems = [...(d.top_gainers || []), ...(d.top_losers || [])];
