@@ -43,10 +43,23 @@ def build_snapshot(max_symbols: int = 25, use_news: bool = True) -> dict:
 
         sig = generate_signal(symbol, df_ind, sentiment_score=sent_score)
         if sig:
+            now_stamp = datetime.now(IST).strftime("%Y-%m-%d %H:%M IST")
+            target_stamp = datetime.now(IST).strftime("%Y-%m-%d") + " 15:30 IST"
+            entry_px = round(sig["entry"], 2)
+            target_px = round(sig["target"], 2)
+            est_pnl_pct = (
+                ((target_px - entry_px) / entry_px) * 100.0
+                if sig["side"] == "BUY"
+                else ((entry_px - target_px) / entry_px) * 100.0
+            ) if entry_px else 0.0
             sig["sentiment_label"] = sent_label
-            sig["entry"] = round(sig["entry"], 2)
+            sig["entry"] = entry_px
             sig["stop_loss"] = round(sig["stop_loss"], 2)
-            sig["target"] = round(sig["target"], 2)
+            sig["target"] = target_px
+            sig["entry_time"] = now_stamp
+            sig["target_time"] = target_stamp
+            sig["last_close"] = round(last_close, 2)
+            sig["est_pnl_pct"] = round(est_pnl_pct, 2)
             signals.append(sig)
 
     movers_sorted = sorted(movers, key=lambda x: x["change_pct"], reverse=True)

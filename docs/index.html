@@ -164,7 +164,7 @@
     <section class="card">
       <h2>Active Paper Trade Alerts <span class="kpi-label">Nifty 50 / Next 50 / 100 / 250 · Equity Cash Only</span></h2>
       <table>
-        <thead><tr><th>Side</th><th>Symbol</th><th>Conf</th><th>Entry</th><th>Stop Loss</th><th>Target</th><th>Sentiment</th><th>Signal Context</th></tr></thead>
+        <thead><tr><th>Side</th><th>Symbol</th><th>Conf</th><th>Entry</th><th>Entry Time</th><th>Stop Loss</th><th>Target</th><th>Target Time</th><th>Last Close</th><th>Est. P&amp;L %</th><th>Sentiment</th><th>Signal Context</th></tr></thead>
         <tbody id="signals"></tbody>
       </table>
     </section>
@@ -378,18 +378,26 @@
         fillMovers("gainers", d.top_gainers || [], "green");
         fillMovers("losers", d.top_losers || [], "red");
 
-        document.getElementById("signals").innerHTML = (d.signals || []).map(s =>
-          `<tr>
+        document.getElementById("signals").innerHTML = (d.signals || []).map(s => {
+          const pnl = s.est_pnl_pct != null ? Number(s.est_pnl_pct) : null;
+          const pnlHtml = pnl != null
+            ? `<b class="${pnl >= 0 ? "green" : "red"}">${pnl >= 0 ? "+" : ""}${pnl}%</b>`
+            : "-";
+          return `<tr>
             <td><span class="badge ${s.side === "BUY" ? "buy" : "sell"}">${s.side}</span></td>
             <td><b>${s.symbol}</b></td>
             <td>${s.confidence}%</td>
             <td>₹${s.entry}</td>
+            <td style="font-size:0.78rem;color:var(--muted);">${s.entry_time || d.updated_at || "-"}</td>
             <td>₹${s.stop_loss}</td>
             <td>₹${s.target}</td>
+            <td style="font-size:0.78rem;color:var(--muted);">${s.target_time || "-"}</td>
+            <td>₹${s.last_close != null ? s.last_close : s.entry}</td>
+            <td>${pnlHtml}</td>
             <td>${s.sentiment_label || "NEUTRAL"}</td>
             <td>${s.reason || ""}</td>
-          </tr>`
-        ).join("") || "<tr><td colspan='8'>No active alerts</td></tr>";
+          </tr>`;
+        }).join("") || "<tr><td colspan='12'>No active alerts</td></tr>";
 
         const preds = d.predictions || {};
         const syms = Object.keys(preds);
