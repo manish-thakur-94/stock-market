@@ -181,9 +181,14 @@
         </button>
         <span style="color:var(--muted);font-size:0.82rem;">Try: RELIANCE, TCS, HDFCBANK, INFY, ICICIBANK, SBIN</span>
       </div>
+      <div id="tvInfoContainer" style="margin-bottom:0.85rem;min-height:110px;background:var(--bg);border-radius:8px;overflow:hidden;"></div>
       <div class="grid2" style="grid-template-columns: 2fr 1fr;">
         <div id="tvChartContainer" style="min-height:420px;background:var(--bg);border-radius:8px;overflow:hidden;"></div>
         <div id="tvGaugeContainer" style="min-height:420px;background:var(--bg);border-radius:8px;overflow:hidden;"></div>
+      </div>
+      <div class="grid2" style="margin-top:0.85rem;grid-template-columns: 1.4fr 1fr;">
+        <div id="tvFinancialsContainer" style="min-height:460px;background:var(--bg);border-radius:8px;overflow:hidden;"></div>
+        <div id="tvNewsContainer" style="min-height:460px;background:var(--bg);border-radius:8px;overflow:hidden;"></div>
       </div>
     </section>
 
@@ -286,6 +291,45 @@
       gaugeWrap.appendChild(gaugeInner);
       gaugeWrap.appendChild(gaugeScript);
       gaugeBox.appendChild(gaugeWrap);
+
+      // Helper for additional TradingView widgets
+      const mountTV = (id, src, height, config) => {
+        const box = document.getElementById(id);
+        if (!box) return;
+        box.innerHTML = "";
+        const wrap = document.createElement("div");
+        wrap.className = "tradingview-widget-container";
+        wrap.style.height = height + "px";
+        wrap.style.width = "100%";
+        const inner = document.createElement("div");
+        inner.className = "tradingview-widget-container__widget";
+        const sc = document.createElement("script");
+        sc.src = src;
+        sc.async = true;
+        sc.textContent = JSON.stringify(config);
+        wrap.appendChild(inner);
+        wrap.appendChild(sc);
+        box.appendChild(wrap);
+      };
+
+      mountTV(
+        "tvInfoContainer",
+        "https://s3.tradingview.com/external-embedding/embed-widget-symbol-info.js",
+        115,
+        { symbol: tvSym, width: "100%", locale: "en", colorTheme: "dark", isTransparent: true }
+      );
+      mountTV(
+        "tvFinancialsContainer",
+        "https://s3.tradingview.com/external-embedding/embed-widget-financials.js",
+        460,
+        { colorTheme: "dark", isTransparent: true, largeChartUrl: "", displayMode: "regular", width: "100%", height: 460, symbol: tvSym, locale: "en" }
+      );
+      mountTV(
+        "tvNewsContainer",
+        "https://s3.tradingview.com/external-embedding/embed-widget-timeline.js",
+        460,
+        { feedMode: "symbol", symbol: tvSym, colorTheme: "dark", isTransparent: true, displayMode: "regular", width: "100%", height: 460, locale: "en" }
+      );
     }
 
     document.getElementById("tvLoadBtn").addEventListener("click", () => {
