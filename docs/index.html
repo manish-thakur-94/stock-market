@@ -82,6 +82,7 @@
         <p id="updated">Educational Equity-Cash Paper Trading &amp; Multi-Horizon Analysis (Nifty 50 / Next 50 / 100 / 250)</p>
       </div>
       <div class="status-box">
+        <span class="pill" id="headerNifty">NIFTY 50: —</span>
         <span class="pill" id="istClock">--:-- IST</span>
         <span class="pill closed" id="marketPill">MARKET CLOSED</span>
       </div>
@@ -99,11 +100,11 @@
           "symbols": [
             { "proName": "NSE:NIFTY", "title": "NIFTY 50" },
             { "proName": "BSE:SENSEX", "title": "SENSEX" },
-            { "proName": "NSE:BANKNIFTY", "title": "BANK NIFTY" },
+            { "proName": "FOREXCOM:UKXGBP", "title": "FTSE 100 (London)" },
+            { "proName": "TVC:SX5E", "title": "EURO STOXX 50 (EU)" },
             { "proName": "FOREXCOM:SPXUSD", "title": "S&P 500" },
             { "proName": "FOREXCOM:NSXUSD", "title": "NASDAQ" },
             { "proName": "FOREXCOM:DJI", "title": "DOW JONES" },
-            { "proName": "FOREXCOM:UKXGBP", "title": "FTSE 100" },
             { "proName": "INDEX:NKY", "title": "NIKKEI 225" }
           ],
           "isTransparent": true,
@@ -113,7 +114,7 @@
         }
         </script>
       </div>
-      <div id="indicesStatusGrid" class="grid-sectors" style="margin-top:0.65rem;"></div>
+      <div id="indicesStatusGrid" style="display:grid;gap:0.85rem;margin-top:0.75rem;"></div>
     </section>
 
     <!-- KPI Row -->
@@ -392,8 +393,14 @@
         document.getElementById("advBar").style.width = ((adv / tot) * 100).toFixed(1) + "%";
         document.getElementById("decBar").style.width = ((dec / tot) * 100).toFixed(1) + "%";
 
-        // Render Index LIVE / CLOSED badges with last close value & recorded date
+        // Render Header NIFTY 50 pill + Country-Segmented Bento / Puzzle Grid
         const idxStatus = d.indices_status || [];
+        const nifty = idxStatus.find(ix => ix.symbol === "^NSEI" || ix.name === "NIFTY 50");
+        if (nifty) {
+          const nCls = nifty.change_pct >= 0 ? "green" : "red";
+          document.getElementById("headerNifty").innerHTML =
+            `NIFTY 50: <b>${Number(nifty.last_close).toLocaleString("en-IN")}</b> <span class="${nCls}">${nifty.change_pct >= 0 ? "+" : ""}${nifty.change_pct}%</span>`;
+        }
         if (idxStatus.length) {
           const isRegionOpen = (region) => {
             const now = new Date();
@@ -401,7 +408,10 @@
               IST: { tz: "Asia/Kolkata", open: "09:15", close: "15:30" },
               US:  { tz: "America/New_York", open: "09:30", close: "16:00" },
               UK:  { tz: "Europe/London", open: "08:00", close: "16:30" },
+              EU:  { tz: "Europe/Berlin", open: "09:00", close: "17:30" },
               JP:  { tz: "Asia/Tokyo", open: "09:00", close: "15:00" },
+              HK:  { tz: "Asia/Hong_Kong", open: "09:30", close: "16:00" },
+              CN:  { tz: "Asia/Shanghai", open: "09:30", close: "15:00" },
             };
             const cfg = map[region];
             if (!cfg) return false;
@@ -410,19 +420,57 @@
             const hhmm = now.toLocaleTimeString("en-GB", { timeZone: cfg.tz, hour: "2-digit", minute: "2-digit", hour12: false });
             return day >= 1 && day <= 5 && hhmm >= cfg.open && hhmm <= cfg.close;
           };
-          document.getElementById("indicesStatusGrid").innerHTML = idxStatus.map(ix => {
+
+          // Group by country: India first, then others alphabetically
+          const groups = {};
+          idxStatus.forEach(ix => {
+            const c = ix.country || (ix.region === "IST" ? "India" : "Global");
+            if (!groups[c]) groups[c] = [];
+            groups[c].push(ix);
+          });
+          const orderedCountries = [
+            ...("India" in groups ? ["India"] : []),
+            ...Object.keys(groups).filter(c => c !== "India").sort()
+          ];
+
+          const renderTile = (ix) => {
             const open = isRegionOpen(ix.region);
             const icon = open ? "🟢 LIVE" : "🟠 CLOSED";
             const cls = ix.change_pct >= 0 ? "green" : "red";
             return `<div class="sector-tile">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:0.35rem;">
                 <span class="name">${ix.name}</span>
-                <span style="font-size:0.7rem;font-weight:700;color:${open ? "#22c55e" : "#f59e0b"};">${icon}</span>
+                <span style="font-size:0.68rem;font-weight:700;color:${open ? "#22c55e" : "#f59e0b"};">${icon}</span>
               </div>
               <div style="font-weight:700;margin-top:0.25rem;">${Number(ix.last_close).toLocaleString("en-IN")} <span class="${cls}" style="font-size:0.8rem;">${ix.change_pct >= 0 ? "+" : ""}${ix.change_pct}%</span></div>
               <div class="sub">Last close: ${ix.last_close_date}</div>
             </div>`;
-          }).join("");
+          };
+
+          const indiaHtml = groups["India"]
+            ? `<div style="border:1px solid var(--border);border-radius:10px;padding:0.85rem;background:rgba(26,38,66,0.45);">
+                <div style="font-weight:700;font-size:0.9rem;margin-bottom:0.6rem;color:var(--accent);">India (${groups["India"].length})</div>
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.6rem;">
+                  ${groups["India"].map(renderTile).join("")}
+                </div>
+              </div>`
+            : "";
+
+          const worldCountries = orderedCountries.filter(c => c !== "India");
+          const worldHtml = worldCountries.length
+            ? `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.75rem;">
+                ${worldCountries.map(c =>
+                  `<div style="border:1px solid var(--border);border-radius:10px;padding:0.75rem;background:rgba(26,38,66,0.3);">
+                    <div style="font-weight:700;font-size:0.86rem;margin-bottom:0.5rem;color:#f8fafc;">${c} (${groups[c].length})</div>
+                    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.55rem;">
+                      ${groups[c].map(renderTile).join("")}
+                    </div>
+                  </div>`
+                ).join("")}
+              </div>`
+            : "";
+
+          document.getElementById("indicesStatusGrid").innerHTML = indiaHtml + worldHtml;
         }
 
         // Build ticker tape from gainers + losers

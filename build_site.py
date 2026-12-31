@@ -82,28 +82,33 @@ def build_snapshot(max_symbols: int = 25, use_news: bool = True) -> dict:
         if res.get("ok"):
             predictions[sym] = res
 
-    # Fetch last close value & recorded date for 10 Indian + 5 International indices
+    # Fetch last close value & recorded date for 10 Indian + 10 World indices grouped by country
     index_map = [
         # India (10)
-        ("NIFTY 50", "^NSEI", "IST"),
-        ("SENSEX", "^BSESN", "IST"),
-        ("BANK NIFTY", "^NSEBANK", "IST"),
-        ("NIFTY IT", "^CNXIT", "IST"),
-        ("NIFTY PHARMA", "^CNXPHARMA", "IST"),
-        ("NIFTY AUTO", "^CNXAUTO", "IST"),
-        ("NIFTY FMCG", "^CNXFMCG", "IST"),
-        ("NIFTY METAL", "^CNXMETAL", "IST"),
-        ("NIFTY ENERGY", "^CNXENERGY", "IST"),
-        ("INDIA VIX", "^INDIAVIX", "IST"),
-        # International (5)
-        ("S&P 500", "^GSPC", "US"),
-        ("NASDAQ", "^IXIC", "US"),
-        ("DOW JONES", "^DJI", "US"),
-        ("FTSE 100", "^FTSE", "UK"),
-        ("NIKKEI 225", "^N225", "JP"),
+        ("NIFTY 50", "^NSEI", "IST", "India"),
+        ("SENSEX", "^BSESN", "IST", "India"),
+        ("BANK NIFTY", "^NSEBANK", "IST", "India"),
+        ("NIFTY IT", "^CNXIT", "IST", "India"),
+        ("NIFTY PHARMA", "^CNXPHARMA", "IST", "India"),
+        ("NIFTY AUTO", "^CNXAUTO", "IST", "India"),
+        ("NIFTY FMCG", "^CNXFMCG", "IST", "India"),
+        ("NIFTY METAL", "^CNXMETAL", "IST", "India"),
+        ("NIFTY ENERGY", "^CNXENERGY", "IST", "India"),
+        ("INDIA VIX", "^INDIAVIX", "IST", "India"),
+        # World Top 10 (by country, rendered alphabetically after India)
+        ("SSE Composite", "000001.SS", "CN", "China"),
+        ("CAC 40", "^FCHI", "EU", "France"),
+        ("DAX", "^GDAXI", "EU", "Germany"),
+        ("EURO STOXX 50", "^STOXX50E", "EU", "Germany"),
+        ("Hang Seng", "^HSI", "HK", "Hong Kong"),
+        ("NIKKEI 225", "^N225", "JP", "Japan"),
+        ("FTSE 100", "^FTSE", "UK", "United Kingdom"),
+        ("S&P 500", "^GSPC", "US", "United States"),
+        ("NASDAQ", "^IXIC", "US", "United States"),
+        ("DOW JONES", "^DJI", "US", "United States"),
     ]
     indices_status = []
-    for label, yf_sym, region in index_map:
+    for label, yf_sym, region, country in index_map:
         idf = fetch_ohlcv(yf_sym, period="5d", interval="1d")
         if not idf.empty:
             last_close = round(float(idf["Close"].iloc[-1]), 2)
@@ -114,6 +119,7 @@ def build_snapshot(max_symbols: int = 25, use_news: bool = True) -> dict:
                 "name": label,
                 "symbol": yf_sym,
                 "region": region,
+                "country": country,
                 "last_close": last_close,
                 "change_pct": chg_pct,
                 "last_close_date": last_date,
