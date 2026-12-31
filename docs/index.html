@@ -167,6 +167,18 @@
         <thead><tr><th>Side</th><th>Symbol</th><th>Conf</th><th>Entry</th><th>Entry Time</th><th>Stop Loss</th><th>Target</th><th>Target Time</th><th>Last Close</th><th>Est. P&amp;L %</th><th>Sentiment</th><th>Signal Context</th></tr></thead>
         <tbody id="signals"></tbody>
       </table>
+      <p style="margin:0.65rem 0 0 0;color:var(--muted);font-size:0.72rem;line-height:1.45;">
+        <b>Legend:</b>
+        <b>Side</b> = BUY (bullish) / SELL (bearish) paper trade ·
+        <b>Conf</b> = Composite confidence score (0–100%, combines technicals, news sentiment &amp; ML model) ·
+        <b>Entry / Entry Time</b> = Suggested entry price &amp; IST alert timestamp ·
+        <b>Stop Loss (SL)</b> = Auto-exit level to limit loss (1.5%) ·
+        <b>Target / Target Time</b> = Expected profit-exit price (2.5%) &amp; EOD window (15:30 IST) ·
+        <b>Last Close</b> = Latest recorded closing price ·
+        <b>Est. P&amp;L %</b> = Estimated return % if Target is hit from Entry ·
+        <b>Sentiment</b> = News mood (POSITIVE / NEUTRAL / NEGATIVE via RSS + VADER) ·
+        <b>Signal Context</b> = Technical &amp; volume reason for the alert.
+      </p>
     </section>
 
     <!-- Live Stock Search & TradingView Charts -->
@@ -205,6 +217,14 @@
         <thead><tr><th>Horizon</th><th>Suggested Buy</th><th>Predicted Sell (Base)</th><th>Bull Case</th><th>Bear Case</th><th>Est. Return</th></tr></thead>
         <tbody id="predRows"></tbody>
       </table>
+      <p style="margin:0.65rem 0 0 0;color:var(--muted);font-size:0.72rem;line-height:1.45;">
+        <b>Legend:</b>
+        <b>Horizon</b> = Holding period from today ·
+        <b>Suggested Buy</b> = Near-current entry adjusted by recent ATR ·
+        <b>Predicted Sell (Base)</b> = Expected price using historical drift &amp; short-term sentiment ·
+        <b>Bull / Bear Case</b> = Optimistic / cautious range (+0.75σ / −0.75σ volatility) ·
+        <b>Est. Return</b> = Base case % change from current price (educational only, not financial advice).
+      </p>
     </section>
 
     <!-- Domain / Sector Context -->
