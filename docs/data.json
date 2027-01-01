@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31 23:21 IST",
+  "updated_at": "2027-01-01 17:23 IST",
   "daily_capital": 50000.0,
   "max_daily_trades": 8,
   "market_summary": {
     "scanned": 25,
-    "advancers": 17,
-    "decliners": 8,
-    "unchanged": 0
+    "advancers": 8,
+    "decliners": 16,
+    "unchanged": 1
   },
   "indices_status": [
     {
@@ -14,99 +14,99 @@
       "symbol": "^NSEI",
       "region": "IST",
       "country": "India",
-      "last_close": 25309.9,
-      "change_pct": 0.92,
-      "last_close_date": "2026-12-31"
+      "last_close": 25275.5,
+      "change_pct": -0.14,
+      "last_close_date": "2027-01-01"
     },
     {
       "name": "SENSEX",
       "symbol": "^BSESN",
       "region": "IST",
       "country": "India",
-      "last_close": 82115.24,
-      "change_pct": 0.7,
-      "last_close_date": "2026-12-31"
+      "last_close": 82154.55,
+      "change_pct": -0.12,
+      "last_close_date": "2027-01-01"
     },
     {
       "name": "BANK NIFTY",
       "symbol": "^NSEBANK",
       "region": "IST",
       "country": "India",
-      "last_close": 62959.55,
-      "change_pct": 0.49,
-      "last_close_date": "2026-12-31"
+      "last_close": 62838.0,
+      "change_pct": -0.19,
+      "last_close_date": "2027-01-01"
     },
     {
       "name": "NIFTY IT",
       "symbol": "^CNXIT",
       "region": "IST",
       "country": "India",
-      "last_close": 32097.05,
-      "change_pct": 1.09,
-      "last_close_date": "2026-12-31"
+      "last_close": 31888.05,
+      "change_pct": -0.65,
+      "last_close_date": "2027-01-01"
     },
     {
       "name": "NIFTY PHARMA",
       "symbol": "^CNXPHARMA",
       "region": "IST",
       "country": "India",
-      "last_close": 31290.4,
-      "change_pct": -1.05,
-      "last_close_date": "2026-12-31"
+      "last_close": 31212.9,
+      "change_pct": -0.25,
+      "last_close_date": "2027-01-01"
     },
     {
       "name": "NIFTY AUTO",
       "symbol": "^CNXAUTO",
       "region": "IST",
       "country": "India",
-      "last_close": 28129.65,
-      "change_pct": 1.46,
-      "last_close_date": "2026-12-31"
+      "last_close": 28273.25,
+      "change_pct": 0.51,
+      "last_close_date": "2027-01-01"
     },
     {
       "name": "NIFTY FMCG",
       "symbol": "^CNXFMCG",
       "region": "IST",
       "country": "India",
-      "last_close": 47206.85,
-      "change_pct": 1.12,
-      "last_close_date": "2026-12-31"
+      "last_close": 47397.25,
+      "change_pct": 0.4,
+      "last_close_date": "2027-01-01"
     },
     {
       "name": "NIFTY METAL",
       "symbol": "^CNXMETAL",
       "region": "IST",
       "country": "India",
-      "last_close": 11298.2,
-      "change_pct": 2.15,
-      "last_close_date": "2026-12-31"
+      "last_close": 11207.75,
+      "change_pct": -0.8,
+      "last_close_date": "2027-01-01"
     },
     {
       "name": "NIFTY ENERGY",
       "symbol": "^CNXENERGY",
       "region": "IST",
       "country": "India",
-      "last_close": 36065.6,
-      "change_pct": 1.17,
-      "last_close_date": "2026-12-31"
+      "last_close": 35879.95,
+      "change_pct": -0.51,
+      "last_close_date": "2027-01-01"
     },
     {
       "name": "INDIA VIX",
       "symbol": "^INDIAVIX",
       "region": "IST",
       "country": "India",
-      "last_close": 13.39,
-      "change_pct": -0.0,
-      "last_close_date": "2026-12-31"
+      "last_close": 13.36,
+      "change_pct": -0.07,
+      "last_close_date": "2027-01-01"
     },
     {
       "name": "SSE Composite",
       "symbol": "000001.SS",
       "region": "CN",
       "country": "China",
-      "last_close": 3583.57,
-      "change_pct": 0.59,
-      "last_close_date": "2026-12-30"
+      "last_close": 3610.97,
+      "change_pct": 0.76,
+      "last_close_date": "2026-12-31"
     },
     {
       "name": "CAC 40",
@@ -140,9 +140,9 @@
       "symbol": "^HSI",
       "region": "HK",
       "country": "Hong Kong",
-      "last_close": 22723.81,
-      "change_pct": 1.01,
-      "last_close_date": "2026-12-30"
+      "last_close": 22773.48,
+      "change_pct": 0.22,
+      "last_close_date": "2026-12-31"
     },
     {
       "name": "NIKKEI 225",
@@ -158,7 +158,7 @@
       "symbol": "^FTSE",
       "region": "UK",
       "country": "United Kingdom",
-      "last_close": 10960.29,
+      "last_close": 10960.3,
       "change_pct": 0.11,
       "last_close_date": "2026-12-31"
     },
@@ -167,8 +167,8 @@
       "symbol": "^GSPC",
       "region": "US",
       "country": "United States",
-      "last_close": 7220.87,
-      "change_pct": -1.51,
+      "last_close": 7265.61,
+      "change_pct": -0.9,
       "last_close_date": "2026-12-31"
     },
     {
@@ -176,8 +176,8 @@
       "symbol": "^IXIC",
       "region": "US",
       "country": "United States",
-      "last_close": 24293.96,
-      "change_pct": -1.76,
+      "last_close": 24493.17,
+      "change_pct": -0.96,
       "last_close_date": "2026-12-31"
     },
     {
@@ -185,205 +185,347 @@
       "symbol": "^DJI",
       "region": "US",
       "country": "United States",
-      "last_close": 49253.75,
-      "change_pct": -1.42,
+      "last_close": 49520.78,
+      "change_pct": -0.88,
       "last_close_date": "2026-12-31"
     }
   ],
   "top_gainers": [
     {
-      "symbol": "TCS.NS",
-      "close": 2518.9,
-      "change_pct": 3.56
+      "symbol": "AXISBANK.NS",
+      "close": 1423.2,
+      "change_pct": 1.53
     },
     {
-      "symbol": "KOTAKBANK.NS",
-      "close": 521.7,
-      "change_pct": 3.04
+      "symbol": "MARUTI.NS",
+      "close": 13000.0,
+      "change_pct": 0.95
     },
     {
-      "symbol": "HCLTECH.NS",
-      "close": 1434.5,
-      "change_pct": 2.68
+      "symbol": "TITAN.NS",
+      "close": 4750.0,
+      "change_pct": 0.61
     },
     {
-      "symbol": "M&M.NS",
-      "close": 3480.3,
-      "change_pct": 2.27
+      "symbol": "HINDUNILVR.NS",
+      "close": 2134.8,
+      "change_pct": 0.6
     },
     {
-      "symbol": "HDFCBANK.NS",
-      "close": 847.9,
-      "change_pct": 1.94
+      "symbol": "ITC.NS",
+      "close": 297.25,
+      "change_pct": 0.32
     }
   ],
   "top_losers": [
     {
-      "symbol": "ULTRACEMCO.NS",
-      "close": 11590.0,
-      "change_pct": -3.38
+      "symbol": "SBIN.NS",
+      "close": 1070.0,
+      "change_pct": -1.2
     },
     {
-      "symbol": "SUNPHARMA.NS",
-      "close": 2136.0,
-      "change_pct": -3.18
+      "symbol": "HCLTECH.NS",
+      "close": 1418.0,
+      "change_pct": -1.15
     },
     {
-      "symbol": "TITAN.NS",
-      "close": 4721.0,
-      "change_pct": -1.55
+      "symbol": "INFY.NS",
+      "close": 1074.0,
+      "change_pct": -1.14
+    },
+    {
+      "symbol": "TATASTEEL.NS",
+      "close": 155.2,
+      "change_pct": -1.02
     },
     {
       "symbol": "WIPRO.NS",
-      "close": 185.26,
-      "change_pct": -1.43
-    },
-    {
-      "symbol": "BAJFINANCE.NS",
-      "close": 1104.1,
-      "change_pct": -1.01
+      "close": 184.0,
+      "change_pct": -0.68
     }
   ],
   "signals": [
     {
+      "symbol": "HDFCBANK.NS",
+      "side": "SELL",
+      "entry": 842.5,
+      "stop_loss": 855.14,
+      "target": 821.44,
+      "rsi": 46.55,
+      "confidence": 72.3,
+      "sentiment_score": 0.169,
+      "reason": "EMA9<EMA21 & MACD bearish (fresh cross)",
+      "sentiment_label": "POSITIVE",
+      "entry_time": "2027-01-01 17:23 IST",
+      "target_time": "2027-01-01 15:30 IST",
+      "last_close": 842.5,
+      "est_pnl_pct": 2.5
+    },
+    {
       "symbol": "SUNPHARMA.NS",
       "side": "BUY",
-      "entry": 2136.0,
-      "stop_loss": 2103.96,
-      "target": 2189.4,
-      "rsi": 62.44,
+      "entry": 2139.0,
+      "stop_loss": 2106.91,
+      "target": 2192.47,
+      "rsi": 62.59,
       "confidence": 72.3,
       "sentiment_score": 0.432,
       "reason": "EMA9>EMA21 & MACD bullish",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2026-12-31 23:21 IST",
-      "target_time": "2026-12-31 15:30 IST",
-      "last_close": 2136.0,
+      "entry_time": "2027-01-01 17:23 IST",
+      "target_time": "2027-01-01 15:30 IST",
+      "last_close": 2139.0,
       "est_pnl_pct": 2.5
     },
     {
       "symbol": "POWERGRID.NS",
       "side": "BUY",
-      "entry": 272.9,
-      "stop_loss": 268.81,
-      "target": 279.72,
-      "rsi": 57.5,
+      "entry": 272.25,
+      "stop_loss": 268.17,
+      "target": 279.06,
+      "rsi": 58.31,
       "confidence": 71.2,
       "sentiment_score": 0.316,
       "reason": "EMA9>EMA21 & MACD bullish",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2026-12-31 23:21 IST",
-      "target_time": "2026-12-31 15:30 IST",
-      "last_close": 272.9,
-      "est_pnl_pct": 2.5
-    },
-    {
-      "symbol": "BAJFINANCE.NS",
-      "side": "BUY",
-      "entry": 1104.1,
-      "stop_loss": 1087.54,
-      "target": 1131.7,
-      "rsi": 55.44,
-      "confidence": 71.1,
-      "sentiment_score": 0.311,
-      "reason": "EMA9>EMA21 & MACD bullish",
-      "sentiment_label": "POSITIVE",
-      "entry_time": "2026-12-31 23:21 IST",
-      "target_time": "2026-12-31 15:30 IST",
-      "last_close": 1104.1,
-      "est_pnl_pct": 2.5
-    },
-    {
-      "symbol": "ULTRACEMCO.NS",
-      "side": "SELL",
-      "entry": 11590.0,
-      "stop_loss": 11763.85,
-      "target": 11300.25,
-      "rsi": 39.49,
-      "confidence": 71.0,
-      "sentiment_score": 0.197,
-      "reason": "EMA9<EMA21 & MACD bearish | Vol 1.7x",
-      "sentiment_label": "POSITIVE",
-      "entry_time": "2026-12-31 23:21 IST",
-      "target_time": "2026-12-31 15:30 IST",
-      "last_close": 11590.0,
-      "est_pnl_pct": 2.5
-    },
-    {
-      "symbol": "NTPC.NS",
-      "side": "SELL",
-      "entry": 316.0,
-      "stop_loss": 320.74,
-      "target": 308.1,
-      "rsi": 45.69,
-      "confidence": 69.8,
-      "sentiment_score": -0.181,
-      "reason": "EMA9<EMA21 & MACD bearish",
-      "sentiment_label": "NEGATIVE",
-      "entry_time": "2026-12-31 23:21 IST",
-      "target_time": "2026-12-31 15:30 IST",
-      "last_close": 316.0,
-      "est_pnl_pct": 2.5
-    },
-    {
-      "symbol": "SBIN.NS",
-      "side": "SELL",
-      "entry": 1083.0,
-      "stop_loss": 1099.24,
-      "target": 1055.92,
-      "rsi": 46.65,
-      "confidence": 68.2,
-      "sentiment_score": -0.022,
-      "reason": "EMA9<EMA21 & MACD bearish",
-      "sentiment_label": "NEUTRAL",
-      "entry_time": "2026-12-31 23:21 IST",
-      "target_time": "2026-12-31 15:30 IST",
-      "last_close": 1083.0,
+      "entry_time": "2027-01-01 17:23 IST",
+      "target_time": "2027-01-01 15:30 IST",
+      "last_close": 272.25,
       "est_pnl_pct": 2.5
     },
     {
       "symbol": "MARUTI.NS",
       "side": "SELL",
-      "entry": 12878.0,
-      "stop_loss": 13071.17,
-      "target": 12556.05,
-      "rsi": 36.18,
-      "confidence": 66.1,
+      "entry": 13000.0,
+      "stop_loss": 13195.0,
+      "target": 12675.0,
+      "rsi": 43.24,
+      "confidence": 71.1,
       "sentiment_score": 0.19,
-      "reason": "EMA9<EMA21 & MACD bearish",
+      "reason": "EMA9<EMA21 & MACD bearish | Vol 1.4x",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2026-12-31 23:21 IST",
-      "target_time": "2026-12-31 15:30 IST",
-      "last_close": 12878.0,
+      "entry_time": "2027-01-01 17:23 IST",
+      "target_time": "2027-01-01 15:30 IST",
+      "last_close": 13000.0,
+      "est_pnl_pct": 2.5
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "side": "BUY",
+      "entry": 1102.0,
+      "stop_loss": 1085.47,
+      "target": 1129.55,
+      "rsi": 56.09,
+      "confidence": 71.0,
+      "sentiment_score": 0.296,
+      "reason": "EMA9>EMA21 & MACD bullish",
+      "sentiment_label": "POSITIVE",
+      "entry_time": "2027-01-01 17:23 IST",
+      "target_time": "2027-01-01 15:30 IST",
+      "last_close": 1102.0,
       "est_pnl_pct": 2.5
     },
     {
       "symbol": "AXISBANK.NS",
-      "side": "SELL",
-      "entry": 1401.7,
-      "stop_loss": 1422.73,
-      "target": 1366.66,
-      "rsi": 51.15,
-      "confidence": 66.0,
+      "side": "BUY",
+      "entry": 1423.2,
+      "stop_loss": 1401.85,
+      "target": 1458.78,
+      "rsi": 57.82,
+      "confidence": 70.0,
       "sentiment_score": 0.197,
-      "reason": "EMA9<EMA21 & MACD bearish",
+      "reason": "EMA9>EMA21 & MACD bullish (fresh cross)",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2026-12-31 23:21 IST",
-      "target_time": "2026-12-31 15:30 IST",
-      "last_close": 1401.7,
+      "entry_time": "2027-01-01 17:23 IST",
+      "target_time": "2027-01-01 15:30 IST",
+      "last_close": 1423.2,
+      "est_pnl_pct": 2.5
+    },
+    {
+      "symbol": "NTPC.NS",
+      "side": "SELL",
+      "entry": 315.9,
+      "stop_loss": 320.64,
+      "target": 308.0,
+      "rsi": 48.11,
+      "confidence": 69.8,
+      "sentiment_score": -0.181,
+      "reason": "EMA9<EMA21 & MACD bearish",
+      "sentiment_label": "NEGATIVE",
+      "entry_time": "2027-01-01 17:23 IST",
+      "target_time": "2027-01-01 15:30 IST",
+      "last_close": 315.9,
+      "est_pnl_pct": 2.5
+    },
+    {
+      "symbol": "HINDUNILVR.NS",
+      "side": "SELL",
+      "entry": 2134.8,
+      "stop_loss": 2166.82,
+      "target": 2081.43,
+      "rsi": 50.67,
+      "confidence": 69.2,
+      "sentiment_score": 0.476,
+      "reason": "EMA9<EMA21 & MACD bearish (fresh cross)",
+      "sentiment_label": "POSITIVE",
+      "entry_time": "2027-01-01 17:23 IST",
+      "target_time": "2027-01-01 15:30 IST",
+      "last_close": 2134.8,
       "est_pnl_pct": 2.5
     }
   ],
   "predictions": {
+    "HDFCBANK.NS": {
+      "ok": true,
+      "symbol": "HDFCBANK.NS",
+      "current_price": 842.5,
+      "verdict": "HOLD",
+      "verdict_score": 42.1,
+      "rsi": 47.62,
+      "sentiment": {
+        "score": 0.142,
+        "label": "POSITIVE",
+        "headlines": [
+          "HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot - Kotak Neo",
+          "HDFC Bank Stock: Price Action, Debt and Momentum Readings - Kalkine India",
+          "Stock Of The Day \n\nBuy HDFC Bank Futures on decline:\n\nSL 800 Tgt 828, 835, 842\n-New MD Anup Bagchi is meeting with Investors in Singapore is very encouraging\n\n#StockOfTheDay #HDFCBank #StockMarketToday #AnilSinghvi - Facebook"
+        ]
+      },
+      "ratios": {
+        "name": "HDFC Bank Limited",
+        "sector": "Financial Services",
+        "industry": "Banks - Regional",
+        "market_cap": 13005200818176,
+        "pe_ratio": 18.4153,
+        "forward_pe": 13.745555,
+        "pb_ratio": 2.1337812,
+        "eps": 45.75,
+        "dividend_yield": 1.53,
+        "debt_to_equity": null,
+        "fifty_two_week_high": 1006.4,
+        "fifty_two_week_low": 669.2
+      },
+      "forecasts": [
+        {
+          "horizon": "Today (Intraday)",
+          "days": 1,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 844.41,
+          "bull_case": 852.96,
+          "bear_case": 835.95,
+          "est_return_pct": 0.23
+        },
+        {
+          "horizon": "This Week (5d)",
+          "days": 5,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 844.64,
+          "bull_case": 859.51,
+          "bear_case": 830.04,
+          "est_return_pct": 0.25
+        },
+        {
+          "horizon": "7 Days",
+          "days": 7,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 844.88,
+          "bull_case": 864.12,
+          "bear_case": 826.06,
+          "est_return_pct": 0.28
+        },
+        {
+          "horizon": "15 Days",
+          "days": 15,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 845.46,
+          "bull_case": 872.82,
+          "bear_case": 818.95,
+          "est_return_pct": 0.35
+        },
+        {
+          "horizon": "30 Days",
+          "days": 30,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 846.74,
+          "bull_case": 886.74,
+          "bear_case": 808.54,
+          "est_return_pct": 0.5
+        },
+        {
+          "horizon": "60 Days",
+          "days": 60,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 847.86,
+          "bull_case": 904.35,
+          "bear_case": 794.91,
+          "est_return_pct": 0.64
+        },
+        {
+          "horizon": "90 Days",
+          "days": 90,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 850.32,
+          "bull_case": 920.5,
+          "bear_case": 785.48,
+          "est_return_pct": 0.93
+        },
+        {
+          "horizon": "180 Days",
+          "days": 180,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 857.59,
+          "bull_case": 959.39,
+          "bear_case": 766.6,
+          "est_return_pct": 1.79
+        },
+        {
+          "horizon": "365 Days (1 Yr)",
+          "days": 365,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 872.82,
+          "bull_case": 1024.16,
+          "bear_case": 743.84,
+          "est_return_pct": 3.6
+        },
+        {
+          "horizon": "2 Years",
+          "days": 730,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 903.58,
+          "bull_case": 1132.86,
+          "bear_case": 720.71,
+          "est_return_pct": 7.25
+        },
+        {
+          "horizon": "3 Years",
+          "days": 1095,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 935.44,
+          "bull_case": 1233.93,
+          "bear_case": 709.15,
+          "est_return_pct": 11.03
+        },
+        {
+          "horizon": "5 Years",
+          "days": 1825,
+          "suggested_buy": 838.81,
+          "predicted_sell_base": 1002.55,
+          "bull_case": 1433.45,
+          "bear_case": 701.18,
+          "est_return_pct": 19.0
+        }
+      ],
+      "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
+    },
     "SUNPHARMA.NS": {
       "ok": true,
       "symbol": "SUNPHARMA.NS",
-      "current_price": 2136.0,
+      "current_price": 2139.0,
       "verdict": "BUY",
-      "verdict_score": 65.3,
-      "rsi": 62.63,
+      "verdict_score": 66.2,
+      "rsi": 62.93,
       "sentiment": {
-        "score": 0.356,
+        "score": 0.41,
         "label": "POSITIVE",
         "headlines": [
           "This Pharma Stock Was Among 2026's Top Nifty, Sensex Gainers, Why Is It Now The Biggest Loser On Year's Last Trading Day? - NDTV Profit",
@@ -395,12 +537,12 @@
         "name": "Sun Pharmaceutical Industries Limited",
         "sector": "Healthcare",
         "industry": "Drug Manufacturers - Specialty & Generic",
-        "market_cap": 5124979163136,
-        "pe_ratio": 46.739605,
-        "forward_pe": 25.173836,
-        "pb_ratio": 5.7319355,
-        "eps": 45.7,
-        "dividend_yield": 0.73,
+        "market_cap": 5132177637376,
+        "pe_ratio": 48.33898,
+        "forward_pe": 25.209192,
+        "pb_ratio": 5.739986,
+        "eps": 44.25,
+        "dividend_yield": 0.75,
         "debt_to_equity": 3.619,
         "fifty_two_week_high": 2206.2,
         "fifty_two_week_low": 1583.7
@@ -409,110 +551,110 @@
         {
           "horizon": "Today (Intraday)",
           "days": 1,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 2149.14,
-          "bull_case": 2169.46,
-          "bear_case": 2129.0,
-          "est_return_pct": 0.61
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 2153.89,
+          "bull_case": 2174.26,
+          "bear_case": 2133.72,
+          "est_return_pct": 0.7
         },
         {
           "horizon": "This Week (5d)",
           "days": 5,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 2152.54,
-          "bull_case": 2187.91,
-          "bear_case": 2117.73,
-          "est_return_pct": 0.77
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 2157.29,
+          "bull_case": 2192.75,
+          "bear_case": 2122.41,
+          "est_return_pct": 0.86
         },
         {
           "horizon": "7 Days",
           "days": 7,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 2155.95,
-          "bull_case": 2201.8,
-          "bear_case": 2111.05,
-          "est_return_pct": 0.93
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 2160.7,
+          "bull_case": 2206.65,
+          "bear_case": 2115.71,
+          "est_return_pct": 1.01
         },
         {
           "horizon": "15 Days",
           "days": 15,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 2164.49,
-          "bull_case": 2229.87,
-          "bear_case": 2101.02,
-          "est_return_pct": 1.33
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 2169.24,
+          "bull_case": 2234.77,
+          "bear_case": 2105.63,
+          "est_return_pct": 1.41
         },
         {
           "horizon": "30 Days",
           "days": 30,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 2183.4,
-          "bull_case": 2279.63,
-          "bear_case": 2091.23,
-          "est_return_pct": 2.22
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 2188.15,
+          "bull_case": 2284.58,
+          "bear_case": 2095.78,
+          "est_return_pct": 2.3
         },
         {
           "horizon": "60 Days",
           "days": 60,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 2210.33,
-          "bull_case": 2347.62,
-          "bear_case": 2081.06,
-          "est_return_pct": 3.48
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 2213.85,
+          "bull_case": 2351.36,
+          "bear_case": 2084.38,
+          "est_return_pct": 3.5
         },
         {
           "horizon": "90 Days",
           "days": 90,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 2247.34,
-          "bull_case": 2420.21,
-          "bear_case": 2086.82,
-          "est_return_pct": 5.21
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 2250.83,
+          "bull_case": 2423.96,
+          "bear_case": 2090.07,
+          "est_return_pct": 5.23
         },
         {
           "horizon": "180 Days",
           "days": 180,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 2360.28,
-          "bull_case": 2621.07,
-          "bear_case": 2125.44,
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 2363.66,
+          "bull_case": 2624.81,
+          "bear_case": 2128.49,
           "est_return_pct": 10.5
         },
         {
           "horizon": "365 Days (1 Yr)",
           "days": 365,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 2611.72,
-          "bull_case": 3032.57,
-          "bear_case": 2249.28,
-          "est_return_pct": 22.27
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 2614.8,
+          "bull_case": 3036.13,
+          "bear_case": 2251.93,
+          "est_return_pct": 22.24
         },
         {
           "horizon": "2 Years",
           "days": 730,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 3187.72,
-          "bull_case": 3937.67,
-          "bear_case": 2580.59,
-          "est_return_pct": 49.24
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 3189.88,
+          "bull_case": 3940.33,
+          "bear_case": 2582.36,
+          "est_return_pct": 49.13
         },
         {
           "horizon": "3 Years",
           "days": 1095,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 3890.74,
-          "bull_case": 5039.82,
-          "bear_case": 3003.65,
-          "est_return_pct": 82.15
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 3891.45,
+          "bull_case": 5040.71,
+          "bear_case": 3004.22,
+          "est_return_pct": 81.93
         },
         {
           "horizon": "5 Years",
           "days": 1825,
-          "suggested_buy": 2123.28,
-          "predicted_sell_base": 5796.12,
-          "bull_case": 8095.11,
-          "bear_case": 4150.03,
-          "est_return_pct": 171.35
+          "suggested_buy": 2126.13,
+          "predicted_sell_base": 5791.43,
+          "bull_case": 8088.5,
+          "bear_case": 4146.71,
+          "est_return_pct": 170.75
         }
       ],
       "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
@@ -520,29 +662,29 @@
     "POWERGRID.NS": {
       "ok": true,
       "symbol": "POWERGRID.NS",
-      "current_price": 272.9,
+      "current_price": 272.25,
       "verdict": "BUY",
-      "verdict_score": 65.1,
-      "rsi": 58.65,
+      "verdict_score": 64.6,
+      "rsi": 57.62,
       "sentiment": {
-        "score": 0.341,
+        "score": 0.305,
         "label": "POSITIVE",
         "headlines": [
           "Power Grid, UltraTech Cem, BSE, Shriram Finance top gainers and losers on Nifty and Sensex on Wednesday - The Economic Times",
-          "Power Grid Corporation of India Shares: Valuation, Balance Sheet and Momentum - Kalkine India",
-          "Power Grid Corporation of India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+          "Power Grid Corporation of India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "Power Grid Corporation of India Shares: Valuation, Balance Sheet and Momentum - Kalkine India"
         ]
       },
       "ratios": {
         "name": "Power Grid Corporation of India Limited",
         "sector": "Utilities",
         "industry": "Utilities - Regulated Electric",
-        "market_cap": 2538134831104,
-        "pe_ratio": 15.665901,
-        "forward_pe": 14.120763,
-        "pb_ratio": 2.3758945,
+        "market_cap": 2532089528320,
+        "pe_ratio": 15.628588,
+        "forward_pe": 14.08713,
+        "pb_ratio": 2.3702357,
         "eps": 17.42,
-        "dividend_yield": 2.74,
+        "dividend_yield": 2.75,
         "debt_to_equity": 145.802,
         "fifty_two_week_high": 324.95,
         "fifty_two_week_low": 242.3
@@ -551,110 +693,252 @@
         {
           "horizon": "Today (Intraday)",
           "days": 1,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 274.48,
-          "bull_case": 277.74,
-          "bear_case": 271.26,
-          "est_return_pct": 0.58
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 273.67,
+          "bull_case": 276.92,
+          "bear_case": 270.46,
+          "est_return_pct": 0.52
         },
         {
           "horizon": "This Week (5d)",
           "days": 5,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 274.83,
-          "bull_case": 280.51,
-          "bear_case": 269.27,
-          "est_return_pct": 0.71
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 274.03,
+          "bull_case": 279.69,
+          "bear_case": 268.48,
+          "est_return_pct": 0.65
         },
         {
           "horizon": "7 Days",
           "days": 7,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 275.19,
-          "bull_case": 282.55,
-          "bear_case": 268.02,
-          "est_return_pct": 0.84
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 274.38,
+          "bull_case": 281.72,
+          "bear_case": 267.23,
+          "est_return_pct": 0.78
         },
         {
           "horizon": "15 Days",
           "days": 15,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 276.08,
-          "bull_case": 286.58,
-          "bear_case": 265.97,
-          "est_return_pct": 1.17
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 275.26,
+          "bull_case": 285.73,
+          "bear_case": 265.18,
+          "est_return_pct": 1.11
         },
         {
           "horizon": "30 Days",
           "days": 30,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 278.05,
-          "bull_case": 293.5,
-          "bear_case": 263.42,
-          "est_return_pct": 1.89
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 277.22,
+          "bull_case": 292.62,
+          "bear_case": 262.62,
+          "est_return_pct": 1.82
         },
         {
           "horizon": "60 Days",
           "days": 60,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 280.72,
-          "bull_case": 302.75,
-          "bear_case": 260.29,
-          "est_return_pct": 2.86
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 279.95,
+          "bull_case": 301.92,
+          "bear_case": 259.57,
+          "est_return_pct": 2.83
         },
         {
           "horizon": "90 Days",
           "days": 90,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 284.56,
-          "bull_case": 312.26,
-          "bear_case": 259.31,
-          "est_return_pct": 4.27
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 283.75,
+          "bull_case": 311.38,
+          "bear_case": 258.57,
+          "est_return_pct": 4.22
         },
         {
           "horizon": "180 Days",
           "days": 180,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 296.2,
-          "bull_case": 337.8,
-          "bear_case": 259.73,
-          "est_return_pct": 8.54
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 295.29,
+          "bull_case": 336.76,
+          "bear_case": 258.93,
+          "est_return_pct": 8.46
         },
         {
           "horizon": "365 Days (1 Yr)",
           "days": 365,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 321.78,
-          "bull_case": 388.08,
-          "bear_case": 266.81,
-          "est_return_pct": 17.91
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 320.61,
+          "bull_case": 386.67,
+          "bear_case": 265.84,
+          "est_return_pct": 17.76
         },
         {
           "horizon": "2 Years",
           "days": 730,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 378.78,
-          "bull_case": 493.67,
-          "bear_case": 290.62,
-          "est_return_pct": 38.8
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 376.99,
+          "bull_case": 491.34,
+          "bear_case": 289.25,
+          "est_return_pct": 38.47
         },
         {
           "horizon": "3 Years",
           "days": 1095,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 445.86,
-          "bull_case": 616.76,
-          "bear_case": 322.32,
-          "est_return_pct": 63.38
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 443.28,
+          "bull_case": 613.19,
+          "bear_case": 320.45,
+          "est_return_pct": 62.82
         },
         {
           "horizon": "5 Years",
           "days": 1825,
-          "suggested_buy": 271.62,
-          "predicted_sell_base": 617.79,
-          "bull_case": 939.21,
-          "bear_case": 406.37,
-          "est_return_pct": 126.38
+          "suggested_buy": 271.0,
+          "predicted_sell_base": 612.87,
+          "bull_case": 931.74,
+          "bear_case": 403.13,
+          "est_return_pct": 125.11
+        }
+      ],
+      "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
+    },
+    "MARUTI.NS": {
+      "ok": true,
+      "symbol": "MARUTI.NS",
+      "current_price": 13000.0,
+      "verdict": "HOLD",
+      "verdict_score": 43.7,
+      "rsi": 42.25,
+      "sentiment": {
+        "score": 0.247,
+        "label": "POSITIVE",
+        "headlines": [
+          "Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, Can Fin Homes and BLS Inte - The Economic Times",
+          "Stocks to watch: Sun Pharma, BHEL, NTPC Green Energy, Maruti & Black Box - Business Standard",
+          "Maruti Suzuki India Share Price Today: Sector and Peer View - Univest"
+        ]
+      },
+      "ratios": {
+        "name": "Maruti Suzuki India Limited",
+        "sector": "Consumer Cyclical",
+        "industry": "Auto Manufacturers",
+        "market_cap": 4087233380352,
+        "pe_ratio": 30.385902,
+        "forward_pe": 23.6795,
+        "pb_ratio": 3.7495637,
+        "eps": 427.83,
+        "dividend_yield": 1.09,
+        "debt_to_equity": 0.076,
+        "fifty_two_week_high": 17370.0,
+        "fifty_two_week_low": 10985.0
+      },
+      "forecasts": [
+        {
+          "horizon": "Today (Intraday)",
+          "days": 1,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 13054.53,
+          "bull_case": 13197.95,
+          "bear_case": 12912.66,
+          "est_return_pct": 0.42
+        },
+        {
+          "horizon": "This Week (5d)",
+          "days": 5,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 13067.08,
+          "bull_case": 13316.73,
+          "bear_case": 12822.1,
+          "est_return_pct": 0.52
+        },
+        {
+          "horizon": "7 Days",
+          "days": 7,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 13079.64,
+          "bull_case": 13403.15,
+          "bear_case": 12763.94,
+          "est_return_pct": 0.61
+        },
+        {
+          "horizon": "15 Days",
+          "days": 15,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 13111.1,
+          "bull_case": 13572.05,
+          "bear_case": 12665.81,
+          "est_return_pct": 0.85
+        },
+        {
+          "horizon": "30 Days",
+          "days": 30,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 13180.59,
+          "bull_case": 13857.37,
+          "bear_case": 12536.86,
+          "est_return_pct": 1.39
+        },
+        {
+          "horizon": "60 Days",
+          "days": 60,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 13275.04,
+          "bull_case": 14237.08,
+          "bear_case": 12378.0,
+          "est_return_pct": 2.12
+        },
+        {
+          "horizon": "90 Days",
+          "days": 90,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 13409.67,
+          "bull_case": 14614.48,
+          "bear_case": 12304.19,
+          "est_return_pct": 3.15
+        },
+        {
+          "horizon": "180 Days",
+          "days": 180,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 13815.18,
+          "bull_case": 15602.67,
+          "bear_case": 12232.47,
+          "est_return_pct": 6.27
+        },
+        {
+          "horizon": "365 Days (1 Yr)",
+          "days": 365,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 14691.57,
+          "bull_case": 17474.25,
+          "bear_case": 12352.01,
+          "est_return_pct": 13.01
+        },
+        {
+          "horizon": "2 Years",
+          "days": 730,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 16582.75,
+          "bull_case": 21192.88,
+          "bear_case": 12975.47,
+          "est_return_pct": 27.56
+        },
+        {
+          "horizon": "3 Years",
+          "days": 1095,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 18717.37,
+          "bull_case": 25276.74,
+          "bear_case": 13860.17,
+          "est_return_pct": 43.98
+        },
+        {
+          "horizon": "5 Years",
+          "days": 1825,
+          "suggested_buy": 12926.73,
+          "predicted_sell_base": 23846.33,
+          "bull_case": 35145.18,
+          "bear_case": 16179.96,
+          "est_return_pct": 83.43
         }
       ],
       "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
@@ -662,29 +946,29 @@
     "BAJFINANCE.NS": {
       "ok": true,
       "symbol": "BAJFINANCE.NS",
-      "current_price": 1104.1,
+      "current_price": 1102.0,
       "verdict": "BUY",
-      "verdict_score": 66.8,
-      "rsi": 55.65,
+      "verdict_score": 65.6,
+      "rsi": 55.04,
       "sentiment": {
-        "score": 0.455,
+        "score": 0.371,
         "label": "POSITIVE",
         "headlines": [
+          "BAJFINANCE Share Price Today - Bajaj Finance on NSE/BSE - scanx.trade",
           "Bajaj Finance Share Price - Live NSE: BAJFINANCE Stock Price & Chart - Upstox",
-          "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "Bajaj Finance Stock Analysis: Market Value, Balance Sheet and RSI - Kalkine India"
+          "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE - CNBC TV18"
         ]
       },
       "ratios": {
         "name": "Bajaj Finance Limited",
         "sector": "Financial Services",
         "industry": "Credit Services",
-        "market_cap": 6997840756736,
-        "pe_ratio": 31.745256,
-        "forward_pe": 21.843737,
-        "pb_ratio": 5.5775585,
+        "market_cap": 6984531181568,
+        "pe_ratio": 31.684877,
+        "forward_pe": 21.80219,
+        "pb_ratio": 5.56695,
         "eps": 34.78,
-        "dividend_yield": 0.48,
+        "dividend_yield": 0.49,
         "debt_to_equity": 342.416,
         "fifty_two_week_high": 1176.4,
         "fifty_two_week_low": 787.9
@@ -693,820 +977,394 @@
         {
           "horizon": "Today (Intraday)",
           "days": 1,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1112.1,
-          "bull_case": 1127.14,
-          "bear_case": 1097.25,
-          "est_return_pct": 0.72
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1108.55,
+          "bull_case": 1123.53,
+          "bear_case": 1093.78,
+          "est_return_pct": 0.59
         },
         {
           "horizon": "This Week (5d)",
           "days": 5,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1112.97,
-          "bull_case": 1139.18,
-          "bear_case": 1087.36,
-          "est_return_pct": 0.8
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1109.36,
+          "bull_case": 1135.44,
+          "bear_case": 1083.87,
+          "est_return_pct": 0.67
         },
         {
           "horizon": "7 Days",
           "days": 7,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1113.84,
-          "bull_case": 1147.82,
-          "bear_case": 1080.87,
-          "est_return_pct": 0.88
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1110.16,
+          "bull_case": 1143.98,
+          "bear_case": 1077.35,
+          "est_return_pct": 0.74
         },
         {
           "horizon": "15 Days",
           "days": 15,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1116.03,
-          "bull_case": 1164.48,
-          "bear_case": 1069.6,
-          "est_return_pct": 1.08
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1112.18,
+          "bull_case": 1160.39,
+          "bear_case": 1065.97,
+          "est_return_pct": 0.92
         },
         {
           "horizon": "30 Days",
           "days": 30,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1120.86,
-          "bull_case": 1192.05,
-          "bear_case": 1053.92,
-          "est_return_pct": 1.52
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1116.63,
+          "bull_case": 1187.45,
+          "bear_case": 1050.03,
+          "est_return_pct": 1.33
         },
         {
           "horizon": "60 Days",
           "days": 60,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1124.56,
-          "bull_case": 1225.61,
-          "bear_case": 1031.84,
-          "est_return_pct": 1.85
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1120.61,
+          "bull_case": 1221.15,
+          "bear_case": 1028.34,
+          "est_return_pct": 1.69
         },
         {
           "horizon": "90 Days",
           "days": 90,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1133.86,
-          "bull_case": 1260.42,
-          "bear_case": 1020.01,
-          "est_return_pct": 2.7
-        },
-        {
-          "horizon": "180 Days",
-          "days": 180,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1161.78,
-          "bull_case": 1349.31,
-          "bear_case": 1000.31,
-          "est_return_pct": 5.22
-        },
-        {
-          "horizon": "365 Days (1 Yr)",
-          "days": 365,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1221.61,
-          "bull_case": 1512.09,
-          "bear_case": 986.93,
-          "est_return_pct": 10.64
-        },
-        {
-          "horizon": "2 Years",
-          "days": 730,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1348.55,
-          "bull_case": 1823.43,
-          "bear_case": 997.35,
-          "est_return_pct": 22.14
-        },
-        {
-          "horizon": "3 Years",
-          "days": 1095,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1488.69,
-          "bull_case": 2154.13,
-          "bear_case": 1028.81,
-          "est_return_pct": 34.83
-        },
-        {
-          "horizon": "5 Years",
-          "days": 1825,
-          "suggested_buy": 1097.2,
-          "predicted_sell_base": 1814.16,
-          "bull_case": 2923.07,
-          "bear_case": 1125.93,
-          "est_return_pct": 64.31
-        }
-      ],
-      "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
-    },
-    "ULTRACEMCO.NS": {
-      "ok": true,
-      "symbol": "ULTRACEMCO.NS",
-      "current_price": 11590.0,
-      "verdict": "HOLD",
-      "verdict_score": 43.0,
-      "rsi": 40.2,
-      "sentiment": {
-        "score": 0.203,
-        "label": "POSITIVE",
-        "headlines": [
-          "UltraTech Cement (NSE:ULTRACEMCO): What Triggered the Share Price Movement on 31 December 2026? - Kalkine India",
-          "UltraTech Cement Ltd (ULTRACEMCO) Share Price Today, Live Chart and News - TechGraph",
-          "UltraTech Cement (NSEI:ULTRACEMCO) Stock Forecast & Analyst Predictions - Simply Wall St"
-        ]
-      },
-      "ratios": {
-        "name": "UltraTech Cement Limited",
-        "sector": "Basic Materials",
-        "industry": "Building Materials",
-        "market_cap": 3408208855040,
-        "pe_ratio": 39.19248,
-        "forward_pe": 28.258717,
-        "pb_ratio": 4.6331034,
-        "eps": 295.72,
-        "dividend_yield": 2.0,
-        "debt_to_equity": 37.694,
-        "fifty_two_week_high": 13110.0,
-        "fifty_two_week_low": 10325.0
-      },
-      "forecasts": [
-        {
-          "horizon": "Today (Intraday)",
-          "days": 1,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 11629.74,
-          "bull_case": 11758.25,
-          "bear_case": 11502.63,
-          "est_return_pct": 0.34
-        },
-        {
-          "horizon": "This Week (5d)",
-          "days": 5,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 11638.52,
-          "bull_case": 11862.18,
-          "bear_case": 11419.08,
-          "est_return_pct": 0.42
-        },
-        {
-          "horizon": "7 Days",
-          "days": 7,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 11647.31,
-          "bull_case": 11937.08,
-          "bear_case": 11364.58,
-          "est_return_pct": 0.49
-        },
-        {
-          "horizon": "15 Days",
-          "days": 15,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 11669.32,
-          "bull_case": 12081.99,
-          "bear_case": 11270.74,
-          "est_return_pct": 0.68
-        },
-        {
-          "horizon": "30 Days",
-          "days": 30,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 11717.88,
-          "bull_case": 12323.13,
-          "bear_case": 11142.36,
-          "est_return_pct": 1.1
-        },
-        {
-          "horizon": "60 Days",
-          "days": 60,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 11782.76,
-          "bull_case": 12641.78,
-          "bear_case": 10982.11,
-          "est_return_pct": 1.66
-        },
-        {
-          "horizon": "90 Days",
-          "days": 90,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 11876.55,
-          "bull_case": 12950.06,
-          "bear_case": 10892.03,
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1129.18,
+          "bull_case": 1255.03,
+          "bear_case": 1015.96,
           "est_return_pct": 2.47
         },
         {
           "horizon": "180 Days",
           "days": 180,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 12157.83,
-          "bull_case": 13740.56,
-          "bear_case": 10757.41,
-          "est_return_pct": 4.9
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1154.89,
+          "bull_case": 1341.03,
+          "bear_case": 994.59,
+          "est_return_pct": 4.8
         },
         {
           "horizon": "365 Days (1 Yr)",
           "days": 365,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 12759.8,
-          "bull_case": 15191.85,
-          "bear_case": 10717.1,
-          "est_return_pct": 10.09
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1209.84,
+          "bull_case": 1497.06,
+          "bear_case": 977.72,
+          "est_return_pct": 9.79
         },
         {
           "horizon": "2 Years",
           "days": 730,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 14033.42,
-          "bull_case": 17960.32,
-          "bear_case": 10965.12,
-          "est_return_pct": 21.08
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1325.76,
+          "bull_case": 1791.84,
+          "bear_case": 980.92,
+          "est_return_pct": 20.31
         },
         {
           "horizon": "3 Years",
           "days": 1095,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 15434.17,
-          "bull_case": 20879.26,
-          "bear_case": 11409.1,
-          "est_return_pct": 33.17
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1452.8,
+          "bull_case": 2101.08,
+          "bear_case": 1004.54,
+          "est_return_pct": 31.83
         },
         {
           "horizon": "5 Years",
           "days": 1825,
-          "suggested_buy": 11521.84,
-          "predicted_sell_base": 18669.07,
-          "bull_case": 27576.7,
-          "bear_case": 12638.72,
-          "est_return_pct": 61.08
+          "suggested_buy": 1095.44,
+          "predicted_sell_base": 1744.55,
+          "bull_case": 2808.99,
+          "bear_case": 1083.47,
+          "est_return_pct": 58.31
         }
       ],
       "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
     },
-    "NTPC.NS": {
+    "AXISBANK.NS": {
       "ok": true,
-      "symbol": "NTPC.NS",
-      "current_price": 316.0,
-      "verdict": "SELL",
-      "verdict_score": 40.0,
-      "rsi": 46.82,
+      "symbol": "AXISBANK.NS",
+      "current_price": 1423.2,
+      "verdict": "BUY",
+      "verdict_score": 65.8,
+      "rsi": 57.47,
       "sentiment": {
-        "score": 0.0,
-        "label": "NEUTRAL",
-        "headlines": [
-          "NTPC Share Price Recovers From Early Losses as India's Power Demand Rises 11% in FY27 - Kotak Neo",
-          "NTPC Limited (NTPC.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "NTPC Stock: Price, Balance Sheet, Valuation and Momentum - Kalkine India"
-        ]
-      },
-      "ratios": {
-        "name": "NTPC Limited",
-        "sector": "Utilities",
-        "industry": "Utilities - Regulated Electric",
-        "market_cap": 3064146690048,
-        "pe_ratio": 10.508813,
-        "forward_pe": 11.172419,
-        "pb_ratio": 1.4352807,
-        "eps": 30.07,
-        "dividend_yield": 2.96,
-        "debt_to_equity": 126.0,
-        "fifty_two_week_high": 414.4,
-        "fifty_two_week_low": 292.05
-      },
-      "forecasts": [
-        {
-          "horizon": "Today (Intraday)",
-          "days": 1,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 316.28,
-          "bull_case": 319.99,
-          "bear_case": 312.62,
-          "est_return_pct": 0.09
-        },
-        {
-          "horizon": "This Week (5d)",
-          "days": 5,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 316.85,
-          "bull_case": 323.31,
-          "bear_case": 310.52,
-          "est_return_pct": 0.27
-        },
-        {
-          "horizon": "7 Days",
-          "days": 7,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 317.42,
-          "bull_case": 325.8,
-          "bear_case": 309.26,
-          "est_return_pct": 0.45
-        },
-        {
-          "horizon": "15 Days",
-          "days": 15,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 318.85,
-          "bull_case": 330.81,
-          "bear_case": 307.32,
-          "est_return_pct": 0.9
-        },
-        {
-          "horizon": "30 Days",
-          "days": 30,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 322.01,
-          "bull_case": 339.66,
-          "bear_case": 305.28,
-          "est_return_pct": 1.9
-        },
-        {
-          "horizon": "60 Days",
-          "days": 60,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 327.84,
-          "bull_case": 353.22,
-          "bear_case": 304.28,
-          "est_return_pct": 3.75
-        },
-        {
-          "horizon": "90 Days",
-          "days": 90,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 334.08,
-          "bull_case": 366.16,
-          "bear_case": 304.8,
-          "est_return_pct": 5.72
-        },
-        {
-          "horizon": "180 Days",
-          "days": 180,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 353.18,
-          "bull_case": 402.09,
-          "bear_case": 310.23,
-          "est_return_pct": 11.77
-        },
-        {
-          "horizon": "365 Days (1 Yr)",
-          "days": 365,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 396.16,
-          "bull_case": 476.61,
-          "bear_case": 329.29,
-          "est_return_pct": 25.37
-        },
-        {
-          "horizon": "2 Years",
-          "days": 730,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 496.66,
-          "bull_case": 645.07,
-          "bear_case": 382.39,
-          "est_return_pct": 57.17
-        },
-        {
-          "horizon": "3 Years",
-          "days": 1095,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 622.65,
-          "bull_case": 857.66,
-          "bear_case": 452.04,
-          "est_return_pct": 97.04
-        },
-        {
-          "horizon": "5 Years",
-          "days": 1825,
-          "suggested_buy": 314.53,
-          "predicted_sell_base": 978.63,
-          "bull_case": 1479.64,
-          "bear_case": 647.27,
-          "est_return_pct": 209.69
-        }
-      ],
-      "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
-    },
-    "TCS.NS": {
-      "ok": true,
-      "symbol": "TCS.NS",
-      "current_price": 2518.9,
-      "verdict": "HOLD",
-      "verdict_score": 46.6,
-      "rsi": 50.0,
-      "sentiment": {
-        "score": 0.439,
+        "score": 0.385,
         "label": "POSITIVE",
         "headlines": [
-          "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge - Livemint",
-          "TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
-          "Tata Consultancy Services Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+          "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart - Upstox",
+          "AXISBANK Share Price Today - Axis Bank on NSE/BSE - scanx.trade",
+          "Axis Bank (NSEI:AXISBANK) - Stock Analysis - Simply Wall St"
         ]
       },
       "ratios": {
-        "name": "Tata Consultancy Services Limited",
-        "sector": "Technology",
-        "industry": "Information Technology Services",
-        "market_cap": 9113599737856,
-        "pe_ratio": 17.656666,
-        "forward_pe": 15.75986,
-        "pb_ratio": 7.6593966,
-        "eps": 142.66,
-        "dividend_yield": 1.97,
-        "debt_to_equity": 9.83,
-        "fifty_two_week_high": 3350.0,
-        "fifty_two_week_low": 1976.8
+        "name": "Axis Bank Limited",
+        "sector": "Financial Services",
+        "industry": "Banks - Regional",
+        "market_cap": 4435415662592,
+        "pe_ratio": 14.851298,
+        "forward_pe": 12.165207,
+        "pb_ratio": 1.9157149,
+        "eps": 95.83,
+        "dividend_yield": 0.07,
+        "debt_to_equity": null,
+        "fifty_two_week_high": 1481.0,
+        "fifty_two_week_low": 1150.3
       },
       "forecasts": [
         {
           "horizon": "Today (Intraday)",
           "days": 1,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2535.03,
-          "bull_case": 2563.18,
-          "bear_case": 2507.18,
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 1432.28,
+          "bull_case": 1448.76,
+          "bear_case": 1415.98,
           "est_return_pct": 0.64
         },
         {
           "horizon": "This Week (5d)",
           "days": 5,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2534.0,
-          "bull_case": 2582.95,
-          "bear_case": 2485.98,
-          "est_return_pct": 0.6
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 1433.95,
+          "bull_case": 1462.66,
+          "bear_case": 1405.8,
+          "est_return_pct": 0.76
         },
         {
           "horizon": "7 Days",
           "days": 7,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2532.97,
-          "bull_case": 2596.31,
-          "bear_case": 2471.17,
-          "est_return_pct": 0.56
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 1435.62,
+          "bull_case": 1472.84,
+          "bear_case": 1399.35,
+          "est_return_pct": 0.87
         },
         {
           "horizon": "15 Days",
           "days": 15,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2530.4,
-          "bull_case": 2620.35,
-          "bear_case": 2443.53,
-          "est_return_pct": 0.46
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 1439.82,
+          "bull_case": 1492.88,
+          "bear_case": 1388.64,
+          "est_return_pct": 1.17
         },
         {
           "horizon": "30 Days",
           "days": 30,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2524.75,
-          "bull_case": 2655.84,
-          "bear_case": 2400.12,
-          "est_return_pct": 0.23
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 1449.08,
+          "bull_case": 1527.11,
+          "bear_case": 1375.04,
+          "est_return_pct": 1.82
         },
         {
           "horizon": "60 Days",
           "days": 60,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2503.5,
-          "bull_case": 2686.98,
-          "bear_case": 2332.54,
-          "est_return_pct": -0.61
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 1460.45,
+          "bull_case": 1571.5,
+          "bear_case": 1357.25,
+          "est_return_pct": 2.62
         },
         {
           "horizon": "90 Days",
           "days": 90,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2492.84,
-          "bull_case": 2719.37,
-          "bear_case": 2285.18,
-          "est_return_pct": -1.03
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 1478.45,
+          "bull_case": 1617.88,
+          "bear_case": 1351.04,
+          "est_return_pct": 3.88
         },
         {
           "horizon": "180 Days",
           "days": 180,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2461.64,
-          "bull_case": 2783.85,
-          "bear_case": 2176.72,
-          "est_return_pct": -2.27
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 1532.89,
+          "bull_case": 1741.25,
+          "bear_case": 1349.47,
+          "est_return_pct": 7.71
         },
         {
           "horizon": "365 Days (1 Yr)",
           "days": 365,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2398.46,
-          "bull_case": 2858.17,
-          "bear_case": 2012.69,
-          "est_return_pct": -4.78
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 1651.72,
+          "bull_case": 1980.8,
+          "bear_case": 1377.31,
+          "est_return_pct": 16.06
         },
         {
           "horizon": "2 Years",
           "days": 730,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2278.76,
-          "bull_case": 2920.12,
-          "bear_case": 1778.27,
-          "est_return_pct": -9.53
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 1913.24,
+          "bull_case": 2473.77,
+          "bear_case": 1479.72,
+          "est_return_pct": 34.43
         },
         {
           "horizon": "3 Years",
           "days": 1095,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 2165.05,
-          "bull_case": 2933.41,
-          "bear_case": 1597.94,
-          "est_return_pct": -14.05
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 2216.17,
+          "bull_case": 3035.79,
+          "bear_case": 1617.84,
+          "est_return_pct": 55.72
         },
         {
           "horizon": "5 Years",
           "days": 1825,
-          "suggested_buy": 2503.17,
-          "predicted_sell_base": 1954.35,
-          "bull_case": 2892.62,
-          "bear_case": 1320.42,
-          "est_return_pct": -22.41
+          "suggested_buy": 1417.29,
+          "predicted_sell_base": 2973.52,
+          "bull_case": 4463.84,
+          "bear_case": 1980.76,
+          "est_return_pct": 108.93
         }
       ],
       "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
     },
-    "KOTAKBANK.NS": {
+    "TITAN.NS": {
       "ok": true,
-      "symbol": "KOTAKBANK.NS",
-      "current_price": 521.7,
+      "symbol": "TITAN.NS",
+      "current_price": 4750.0,
       "verdict": "BUY",
-      "verdict_score": 61.9,
-      "rsi": 58.15,
+      "verdict_score": 67.1,
+      "rsi": 50.61,
       "sentiment": {
-        "score": 0.125,
+        "score": 0.474,
         "label": "POSITIVE",
         "headlines": [
-          "Kotak Mahindra Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "Kotak Mahindra Bank restores digital services after Cloud security scare - Business Standard",
-          "Top gainers and losers, Oct 6: Trent rallies 13%, BSE, Kotak Bank shares jump 4%, Coal India falls 3%; check list - Upstox"
+          "Titan, Kalyan Jewellers: UBS Sees 15-17% Store Growth in Q3 Earnings, Says Q4 May Trigger A Jewellery Stock Re-Rating - NDTV Profit",
+          "Titan Securities gets NSE approval for equity listing from Jan 1, 2027 - scanx.trade",
+          "Jewellery Stocks Rally Ahead of US Fed Rate Decision; Titan, Kalyan Jewellers and PC Jeweller Gain - Kotak Neo"
         ]
       },
       "ratios": {
-        "name": "Kotak Mahindra Bank Limited",
-        "sector": "Financial Services",
-        "industry": "Banks - Regional",
-        "market_cap": 5191014809600,
-        "pe_ratio": 24.175163,
-        "forward_pe": 21.07695,
-        "pb_ratio": 2.6611917,
-        "eps": 21.58,
-        "dividend_yield": 0.13,
-        "debt_to_equity": null,
-        "fifty_two_week_high": 537.05,
-        "fifty_two_week_low": 345.5
+        "name": "Titan Company Limited",
+        "sector": "Consumer Cyclical",
+        "industry": "Luxury Goods",
+        "market_cap": 4214733406208,
+        "pe_ratio": 59.952034,
+        "forward_pe": 53.613266,
+        "pb_ratio": 23.085821,
+        "eps": 79.23,
+        "dividend_yield": 0.32,
+        "debt_to_equity": 218.562,
+        "fifty_two_week_high": 5186.7,
+        "fifty_two_week_low": 3825.0
       },
       "forecasts": [
         {
           "horizon": "Today (Intraday)",
           "days": 1,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 522.84,
-          "bull_case": 528.41,
-          "bear_case": 517.33,
-          "est_return_pct": 0.22
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 4786.41,
+          "bull_case": 4839.48,
+          "bear_case": 4733.92,
+          "est_return_pct": 0.77
         },
         {
           "horizon": "This Week (5d)",
           "days": 5,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 523.16,
-          "bull_case": 532.86,
-          "bear_case": 513.64,
-          "est_return_pct": 0.28
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 4791.44,
+          "bull_case": 4883.84,
+          "bear_case": 4700.8,
+          "est_return_pct": 0.87
         },
         {
           "horizon": "7 Days",
           "days": 7,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 523.48,
-          "bull_case": 536.04,
-          "bear_case": 511.22,
-          "est_return_pct": 0.34
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 4796.48,
+          "bull_case": 4916.22,
+          "bear_case": 4679.66,
+          "est_return_pct": 0.98
         },
         {
           "horizon": "15 Days",
           "days": 15,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 524.29,
-          "bull_case": 542.16,
-          "bear_case": 507.0,
-          "est_return_pct": 0.5
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 4809.11,
+          "bull_case": 4979.76,
+          "bear_case": 4644.3,
+          "est_return_pct": 1.24
         },
         {
           "horizon": "30 Days",
           "days": 30,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 526.06,
-          "bull_case": 552.24,
-          "bear_case": 501.11,
-          "est_return_pct": 0.84
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 4836.99,
+          "bull_case": 5087.7,
+          "bear_case": 4598.64,
+          "est_return_pct": 1.83
         },
         {
           "horizon": "60 Days",
           "days": 60,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 528.63,
-          "bull_case": 565.76,
-          "bear_case": 493.94,
-          "est_return_pct": 1.33
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 4865.0,
+          "bull_case": 5220.93,
+          "bear_case": 4533.34,
+          "est_return_pct": 2.42
         },
         {
           "horizon": "90 Days",
           "days": 90,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 532.05,
-          "bull_case": 578.37,
-          "bear_case": 489.44,
-          "est_return_pct": 1.98
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 4919.0,
+          "bull_case": 5365.2,
+          "bear_case": 4509.91,
+          "est_return_pct": 3.56
         },
         {
           "horizon": "180 Days",
           "days": 180,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 542.27,
-          "bull_case": 610.21,
-          "bear_case": 481.89,
-          "est_return_pct": 3.94
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 5081.96,
+          "bull_case": 5745.92,
+          "bear_case": 4494.72,
+          "est_return_pct": 6.99
         },
         {
           "horizon": "365 Days (1 Yr)",
           "days": 365,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 563.98,
-          "bull_case": 667.35,
-          "bear_case": 476.63,
-          "est_return_pct": 8.1
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 5435.67,
+          "bull_case": 6475.55,
+          "bear_case": 4562.78,
+          "est_return_pct": 14.44
         },
         {
           "horizon": "2 Years",
           "days": 730,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 609.31,
-          "bull_case": 773.04,
-          "bear_case": 480.26,
-          "est_return_pct": 16.79
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 6205.59,
+          "bull_case": 7948.71,
+          "bear_case": 4844.73,
+          "est_return_pct": 30.64
         },
         {
           "horizon": "3 Years",
           "days": 1095,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 658.28,
-          "bull_case": 881.06,
-          "bear_case": 491.84,
-          "est_return_pct": 26.18
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 7084.57,
+          "bull_case": 9593.79,
+          "bear_case": 5231.63,
+          "est_return_pct": 49.15
         },
         {
           "horizon": "5 Years",
           "days": 1825,
-          "suggested_buy": 518.91,
-          "predicted_sell_base": 768.35,
-          "bull_case": 1119.41,
-          "bear_case": 527.39,
-          "est_return_pct": 47.28
-        }
-      ],
-      "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
-    },
-    "HCLTECH.NS": {
-      "ok": true,
-      "symbol": "HCLTECH.NS",
-      "current_price": 1434.5,
-      "verdict": "SELL",
-      "verdict_score": 41.9,
-      "rsi": 49.79,
-      "sentiment": {
-        "score": 0.126,
-        "label": "POSITIVE",
-        "headlines": [
-          "TCS, Infosys, Wipro, HCLTech: Citi Stays Bearish On IT Stocks, Sees Muted Earnings Growth Through FY29 - NDTV Profit",
-          "HCL Technologies Stock: Price Action, Debt and Momentum Readings - Kalkine India",
-          "HCL Technologies Ltd. Share Price Today - HCL Technologies Ltd. Stock Price Live NSE/BSE - CNBC TV18"
-        ]
-      },
-      "ratios": {
-        "name": "HCL Technologies Limited",
-        "sector": "Technology",
-        "industry": "Information Technology Services",
-        "market_cap": 3882654367744,
-        "pe_ratio": 21.223555,
-        "forward_pe": 17.908558,
-        "pb_ratio": 5.18405,
-        "eps": 67.59,
-        "dividend_yield": 3.44,
-        "debt_to_equity": 7.905,
-        "fifty_two_week_high": 1780.1,
-        "fifty_two_week_low": 1030.0
-      },
-      "forecasts": [
-        {
-          "horizon": "Today (Intraday)",
-          "days": 1,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1437.55,
-          "bull_case": 1455.21,
-          "bear_case": 1420.11,
-          "est_return_pct": 0.21
-        },
-        {
-          "horizon": "This Week (5d)",
-          "days": 5,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1438.23,
-          "bull_case": 1468.97,
-          "bear_case": 1408.14,
-          "est_return_pct": 0.26
-        },
-        {
-          "horizon": "7 Days",
-          "days": 7,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1438.91,
-          "bull_case": 1478.74,
-          "bear_case": 1400.16,
-          "est_return_pct": 0.31
-        },
-        {
-          "horizon": "15 Days",
-          "days": 15,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1440.62,
-          "bull_case": 1497.32,
-          "bear_case": 1386.06,
-          "est_return_pct": 0.43
-        },
-        {
-          "horizon": "30 Days",
-          "days": 30,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1444.37,
-          "bull_case": 1527.48,
-          "bear_case": 1365.78,
-          "est_return_pct": 0.69
-        },
-        {
-          "horizon": "60 Days",
-          "days": 60,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1449.38,
-          "bull_case": 1567.23,
-          "bear_case": 1340.4,
-          "est_return_pct": 1.04
-        },
-        {
-          "horizon": "90 Days",
-          "days": 90,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1456.6,
-          "bull_case": 1603.57,
-          "bear_case": 1323.09,
-          "est_return_pct": 1.54
-        },
-        {
-          "horizon": "180 Days",
-          "days": 180,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1478.1,
-          "bull_case": 1693.35,
-          "bear_case": 1290.22,
-          "est_return_pct": 3.04
-        },
-        {
-          "horizon": "365 Days (1 Yr)",
-          "days": 365,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1523.51,
-          "bull_case": 1849.33,
-          "bear_case": 1255.09,
-          "est_return_pct": 6.2
-        },
-        {
-          "horizon": "2 Years",
-          "days": 730,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1617.02,
-          "bull_case": 2126.91,
-          "bear_case": 1229.37,
-          "est_return_pct": 12.72
-        },
-        {
-          "horizon": "3 Years",
-          "days": 1095,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1716.27,
-          "bull_case": 2400.88,
-          "bear_case": 1226.88,
-          "est_return_pct": 19.64
-        },
-        {
-          "horizon": "5 Years",
-          "days": 1825,
-          "suggested_buy": 1424.77,
-          "predicted_sell_base": 1933.43,
-          "bull_case": 2982.19,
-          "bear_case": 1253.49,
-          "est_return_pct": 34.78
+          "suggested_buy": 4726.45,
+          "predicted_sell_base": 9233.65,
+          "bull_case": 13657.38,
+          "bear_case": 6242.8,
+          "est_return_pct": 94.39
         }
       ],
       "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
