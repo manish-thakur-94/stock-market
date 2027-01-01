@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 18:18 IST",
+  "updated_at": "2027-01-01 23:38 IST",
   "daily_capital": 50000.0,
   "max_daily_trades": 8,
   "market_summary": {
@@ -23,8 +23,8 @@
       "symbol": "^BSESN",
       "region": "IST",
       "country": "India",
-      "last_close": 82154.55,
-      "change_pct": -0.12,
+      "last_close": 82228.83,
+      "change_pct": -0.02,
       "last_close_date": "2027-01-01"
     },
     {
@@ -256,7 +256,7 @@
       "sentiment_score": 0.169,
       "reason": "EMA9<EMA21 & MACD bearish (fresh cross)",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2027-01-01 18:18 IST",
+      "entry_time": "2027-01-01 23:38 IST",
       "target_time": "2027-01-01 15:30 IST",
       "last_close": 842.5,
       "est_pnl_pct": 2.5
@@ -272,7 +272,7 @@
       "sentiment_score": 0.432,
       "reason": "EMA9>EMA21 & MACD bullish",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2027-01-01 18:18 IST",
+      "entry_time": "2027-01-01 23:38 IST",
       "target_time": "2027-01-01 15:30 IST",
       "last_close": 2139.0,
       "est_pnl_pct": 2.5
@@ -288,7 +288,7 @@
       "sentiment_score": 0.316,
       "reason": "EMA9>EMA21 & MACD bullish",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2027-01-01 18:18 IST",
+      "entry_time": "2027-01-01 23:38 IST",
       "target_time": "2027-01-01 15:30 IST",
       "last_close": 272.25,
       "est_pnl_pct": 2.5
@@ -304,7 +304,7 @@
       "sentiment_score": 0.19,
       "reason": "EMA9<EMA21 & MACD bearish | Vol 1.4x",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2027-01-01 18:18 IST",
+      "entry_time": "2027-01-01 23:38 IST",
       "target_time": "2027-01-01 15:30 IST",
       "last_close": 13000.0,
       "est_pnl_pct": 2.5
@@ -320,7 +320,7 @@
       "sentiment_score": 0.296,
       "reason": "EMA9>EMA21 & MACD bullish",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2027-01-01 18:18 IST",
+      "entry_time": "2027-01-01 23:38 IST",
       "target_time": "2027-01-01 15:30 IST",
       "last_close": 1102.0,
       "est_pnl_pct": 2.5
@@ -336,25 +336,9 @@
       "sentiment_score": 0.197,
       "reason": "EMA9>EMA21 & MACD bullish (fresh cross)",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2027-01-01 18:18 IST",
+      "entry_time": "2027-01-01 23:38 IST",
       "target_time": "2027-01-01 15:30 IST",
       "last_close": 1423.2,
-      "est_pnl_pct": 2.5
-    },
-    {
-      "symbol": "NTPC.NS",
-      "side": "SELL",
-      "entry": 315.9,
-      "stop_loss": 320.64,
-      "target": 308.0,
-      "rsi": 48.11,
-      "confidence": 69.8,
-      "sentiment_score": -0.181,
-      "reason": "EMA9<EMA21 & MACD bearish",
-      "sentiment_label": "NEGATIVE",
-      "entry_time": "2027-01-01 18:18 IST",
-      "target_time": "2027-01-01 15:30 IST",
-      "last_close": 315.9,
       "est_pnl_pct": 2.5
     },
     {
@@ -368,9 +352,25 @@
       "sentiment_score": 0.476,
       "reason": "EMA9<EMA21 & MACD bearish (fresh cross)",
       "sentiment_label": "POSITIVE",
-      "entry_time": "2027-01-01 18:18 IST",
+      "entry_time": "2027-01-01 23:38 IST",
       "target_time": "2027-01-01 15:30 IST",
       "last_close": 2134.8,
+      "est_pnl_pct": 2.5
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "side": "SELL",
+      "entry": 1230.7,
+      "stop_loss": 1249.16,
+      "target": 1199.93,
+      "rsi": 35.86,
+      "confidence": 67.8,
+      "sentiment_score": 0.023,
+      "reason": "EMA9<EMA21 & MACD bearish",
+      "sentiment_label": "NEUTRAL",
+      "entry_time": "2027-01-01 23:38 IST",
+      "target_time": "2027-01-01 15:30 IST",
+      "last_close": 1230.7,
       "est_pnl_pct": 2.5
     }
   ],
@@ -392,18 +392,18 @@
         ]
       },
       "ratios": {
-        "name": "HDFC Bank Limited",
-        "sector": "Financial Services",
-        "industry": "Banks - Regional",
-        "market_cap": 13005200818176,
-        "pe_ratio": 18.4153,
-        "forward_pe": 13.745555,
-        "pb_ratio": 2.1337812,
-        "eps": 45.75,
-        "dividend_yield": 1.53,
+        "name": "HDFCBANK.NS",
+        "sector": "N/A",
+        "industry": "N/A",
+        "market_cap": null,
+        "pe_ratio": null,
+        "forward_pe": null,
+        "pb_ratio": null,
+        "eps": null,
+        "dividend_yield": null,
         "debt_to_equity": null,
-        "fifty_two_week_high": 1006.4,
-        "fifty_two_week_low": 669.2
+        "fifty_two_week_high": null,
+        "fifty_two_week_low": null
       },
       "forecasts": [
         {
@@ -534,18 +534,18 @@
         ]
       },
       "ratios": {
-        "name": "Sun Pharmaceutical Industries Limited",
-        "sector": "Healthcare",
-        "industry": "Drug Manufacturers - Specialty & Generic",
-        "market_cap": 5132177637376,
-        "pe_ratio": 48.33898,
-        "forward_pe": 25.209192,
-        "pb_ratio": 5.739986,
-        "eps": 44.25,
-        "dividend_yield": 0.75,
-        "debt_to_equity": 3.619,
-        "fifty_two_week_high": 2206.2,
-        "fifty_two_week_low": 1583.7
+        "name": "SUNPHARMA.NS",
+        "sector": "N/A",
+        "industry": "N/A",
+        "market_cap": null,
+        "pe_ratio": null,
+        "forward_pe": null,
+        "pb_ratio": null,
+        "eps": null,
+        "dividend_yield": null,
+        "debt_to_equity": null,
+        "fifty_two_week_high": null,
+        "fifty_two_week_low": null
       },
       "forecasts": [
         {
@@ -676,18 +676,18 @@
         ]
       },
       "ratios": {
-        "name": "Power Grid Corporation of India Limited",
-        "sector": "Utilities",
-        "industry": "Utilities - Regulated Electric",
-        "market_cap": 2532089528320,
-        "pe_ratio": 15.628588,
-        "forward_pe": 14.08713,
-        "pb_ratio": 2.3702357,
-        "eps": 17.42,
-        "dividend_yield": 2.75,
-        "debt_to_equity": 145.802,
-        "fifty_two_week_high": 324.95,
-        "fifty_two_week_low": 242.3
+        "name": "POWERGRID.NS",
+        "sector": "N/A",
+        "industry": "N/A",
+        "market_cap": null,
+        "pe_ratio": null,
+        "forward_pe": null,
+        "pb_ratio": null,
+        "eps": null,
+        "dividend_yield": null,
+        "debt_to_equity": null,
+        "fifty_two_week_high": null,
+        "fifty_two_week_low": null
       },
       "forecasts": [
         {
@@ -805,136 +805,140 @@
       "ok": true,
       "symbol": "MARUTI.NS",
       "current_price": 13000.0,
-      "verdict": "SELL",
-      "verdict_score": 40.0,
+      "verdict": "HOLD",
+      "verdict_score": 43.7,
       "rsi": 42.25,
       "sentiment": {
-        "score": 0.0,
-        "label": "NEUTRAL",
-        "headlines": []
+        "score": 0.247,
+        "label": "POSITIVE",
+        "headlines": [
+          "Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, Can Fin Homes and BLS Inte - The Economic Times",
+          "Stocks to watch: Sun Pharma, BHEL, NTPC Green Energy, Maruti & Black Box - Business Standard",
+          "Maruti Suzuki India Share Price Today: Sector and Peer View - Univest"
+        ]
       },
       "ratios": {
-        "name": "Maruti Suzuki India Limited",
-        "sector": "Consumer Cyclical",
-        "industry": "Auto Manufacturers",
-        "market_cap": 4087233380352,
-        "pe_ratio": 30.385902,
-        "forward_pe": 23.6795,
-        "pb_ratio": 3.7495637,
-        "eps": 427.83,
-        "dividend_yield": 1.09,
-        "debt_to_equity": 0.076,
-        "fifty_two_week_high": 17370.0,
-        "fifty_two_week_low": 10985.0
+        "name": "MARUTI.NS",
+        "sector": "N/A",
+        "industry": "N/A",
+        "market_cap": null,
+        "pe_ratio": null,
+        "forward_pe": null,
+        "pb_ratio": null,
+        "eps": null,
+        "dividend_yield": null,
+        "debt_to_equity": null,
+        "fifty_two_week_high": null,
+        "fifty_two_week_low": null
       },
       "forecasts": [
         {
           "horizon": "Today (Intraday)",
           "days": 1,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 13006.25,
-          "bull_case": 13149.14,
-          "bear_case": 12864.91,
-          "est_return_pct": 0.05
+          "predicted_sell_base": 13054.53,
+          "bull_case": 13197.95,
+          "bear_case": 12912.66,
+          "est_return_pct": 0.42
         },
         {
           "horizon": "This Week (5d)",
           "days": 5,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 13018.75,
-          "bull_case": 13267.49,
-          "bear_case": 12774.68,
-          "est_return_pct": 0.14
+          "predicted_sell_base": 13067.08,
+          "bull_case": 13316.73,
+          "bear_case": 12822.1,
+          "est_return_pct": 0.52
         },
         {
           "horizon": "7 Days",
           "days": 7,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 13031.27,
-          "bull_case": 13353.58,
-          "bear_case": 12716.74,
-          "est_return_pct": 0.24
+          "predicted_sell_base": 13079.64,
+          "bull_case": 13403.15,
+          "bear_case": 12763.94,
+          "est_return_pct": 0.61
         },
         {
           "horizon": "15 Days",
           "days": 15,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 13062.62,
-          "bull_case": 13521.86,
-          "bear_case": 12618.97,
-          "est_return_pct": 0.48
+          "predicted_sell_base": 13111.1,
+          "bull_case": 13572.05,
+          "bear_case": 12665.81,
+          "est_return_pct": 0.85
         },
         {
           "horizon": "30 Days",
           "days": 30,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 13131.84,
-          "bull_case": 13806.12,
-          "bear_case": 12490.5,
-          "est_return_pct": 1.01
+          "predicted_sell_base": 13180.59,
+          "bull_case": 13857.37,
+          "bear_case": 12536.86,
+          "est_return_pct": 1.39
         },
         {
           "horizon": "60 Days",
           "days": 60,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 13258.65,
-          "bull_case": 14219.51,
-          "bear_case": 12362.72,
-          "est_return_pct": 1.99
+          "predicted_sell_base": 13275.04,
+          "bull_case": 14237.08,
+          "bear_case": 12378.0,
+          "est_return_pct": 2.12
         },
         {
           "horizon": "90 Days",
           "days": 90,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 13393.12,
-          "bull_case": 14596.44,
-          "bear_case": 12289.0,
-          "est_return_pct": 3.02
+          "predicted_sell_base": 13409.67,
+          "bull_case": 14614.48,
+          "bear_case": 12304.19,
+          "est_return_pct": 3.15
         },
         {
           "horizon": "180 Days",
           "days": 180,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 13798.13,
-          "bull_case": 15583.41,
-          "bear_case": 12217.38,
-          "est_return_pct": 6.14
+          "predicted_sell_base": 13815.18,
+          "bull_case": 15602.67,
+          "bear_case": 12232.47,
+          "est_return_pct": 6.27
         },
         {
           "horizon": "365 Days (1 Yr)",
           "days": 365,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 14673.43,
-          "bull_case": 17452.68,
-          "bear_case": 12336.76,
-          "est_return_pct": 12.87
+          "predicted_sell_base": 14691.57,
+          "bull_case": 17474.25,
+          "bear_case": 12352.01,
+          "est_return_pct": 13.01
         },
         {
           "horizon": "2 Years",
           "days": 730,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 16562.28,
-          "bull_case": 21166.72,
-          "bear_case": 12959.45,
-          "est_return_pct": 27.4
+          "predicted_sell_base": 16582.75,
+          "bull_case": 21192.88,
+          "bear_case": 12975.47,
+          "est_return_pct": 27.56
         },
         {
           "horizon": "3 Years",
           "days": 1095,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 18694.27,
-          "bull_case": 25245.55,
-          "bear_case": 13843.06,
-          "est_return_pct": 43.8
+          "predicted_sell_base": 18717.37,
+          "bull_case": 25276.74,
+          "bear_case": 13860.17,
+          "est_return_pct": 43.98
         },
         {
           "horizon": "5 Years",
           "days": 1825,
           "suggested_buy": 12926.73,
-          "predicted_sell_base": 23816.9,
-          "bull_case": 35101.8,
-          "bear_case": 16159.99,
-          "est_return_pct": 83.21
+          "predicted_sell_base": 23846.33,
+          "bull_case": 35145.18,
+          "bear_case": 16179.96,
+          "est_return_pct": 83.43
         }
       ],
       "note": "Educational statistical projection based on historical drift, volatility, technicals, and RSS sentiment. Not financial advice."
@@ -956,18 +960,18 @@
         ]
       },
       "ratios": {
-        "name": "Bajaj Finance Limited",
-        "sector": "Financial Services",
-        "industry": "Credit Services",
-        "market_cap": 6984531181568,
-        "pe_ratio": 31.684877,
-        "forward_pe": 21.80219,
-        "pb_ratio": 5.56695,
-        "eps": 34.78,
-        "dividend_yield": 0.49,
-        "debt_to_equity": 342.416,
-        "fifty_two_week_high": 1176.4,
-        "fifty_two_week_low": 787.9
+        "name": "BAJFINANCE.NS",
+        "sector": "N/A",
+        "industry": "N/A",
+        "market_cap": null,
+        "pe_ratio": null,
+        "forward_pe": null,
+        "pb_ratio": null,
+        "eps": null,
+        "dividend_yield": null,
+        "debt_to_equity": null,
+        "fifty_two_week_high": null,
+        "fifty_two_week_low": null
       },
       "forecasts": [
         {
@@ -1098,18 +1102,18 @@
         ]
       },
       "ratios": {
-        "name": "Axis Bank Limited",
-        "sector": "Financial Services",
-        "industry": "Banks - Regional",
-        "market_cap": 4435415662592,
-        "pe_ratio": 14.851298,
-        "forward_pe": 12.165207,
-        "pb_ratio": 1.9157149,
-        "eps": 95.83,
-        "dividend_yield": 0.07,
+        "name": "AXISBANK.NS",
+        "sector": "N/A",
+        "industry": "N/A",
+        "market_cap": null,
+        "pe_ratio": null,
+        "forward_pe": null,
+        "pb_ratio": null,
+        "eps": null,
+        "dividend_yield": null,
         "debt_to_equity": null,
-        "fifty_two_week_high": 1481.0,
-        "fifty_two_week_low": 1150.3
+        "fifty_two_week_high": null,
+        "fifty_two_week_low": null
       },
       "forecasts": [
         {
@@ -1240,18 +1244,18 @@
         ]
       },
       "ratios": {
-        "name": "Titan Company Limited",
-        "sector": "Consumer Cyclical",
-        "industry": "Luxury Goods",
-        "market_cap": 4214733406208,
-        "pe_ratio": 59.952034,
-        "forward_pe": 53.613266,
-        "pb_ratio": 23.085821,
-        "eps": 79.23,
-        "dividend_yield": 0.32,
-        "debt_to_equity": 218.562,
-        "fifty_two_week_high": 5186.7,
-        "fifty_two_week_low": 3825.0
+        "name": "TITAN.NS",
+        "sector": "N/A",
+        "industry": "N/A",
+        "market_cap": null,
+        "pe_ratio": null,
+        "forward_pe": null,
+        "pb_ratio": null,
+        "eps": null,
+        "dividend_yield": null,
+        "debt_to_equity": null,
+        "fifty_two_week_high": null,
+        "fifty_two_week_low": null
       },
       "forecasts": [
         {
